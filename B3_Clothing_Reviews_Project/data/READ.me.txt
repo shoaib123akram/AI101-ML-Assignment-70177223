@@ -1,0 +1,49 @@
+
+# Dataset Information
+
+## Dataset Name
+Women's E-Commerce Clothing Reviews
+
+## Dataset Source
+Kaggle
+
+## Dataset Link
+https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
+
+## Dataset Description
+This dataset contains customer reviews of women's clothing products.
+
+## Dataset Size
+- Total Records: 23,486
+- Total Columns: 10
+- Target Column: Rating
+- Classes: 1, 2, 3, 4, 5
+
+## Features
+- Clothing ID
+- Age
+- Title
+- Review Text
+- Positive Feedback Count
+- Division Name
+- Department Name
+- Class Name
+
+## Excluded Column
+Recommended IND is excluded from model input
+because it causes data leakage.
+
+## Data Preparation
+- Remove rows with empty Review Text.
+- Merge Title and Review Text.
+- Preserve the original dataset.
+- Perform preprocessing in the notebook.
+
+## Download Instructions
+Download the dataset from the Kaggle link above.
+Extract the ZIP file and place the CSV file
+inside this data folder.
+
+## License
+Refer to the original Kaggle dataset page
+for licensing information.

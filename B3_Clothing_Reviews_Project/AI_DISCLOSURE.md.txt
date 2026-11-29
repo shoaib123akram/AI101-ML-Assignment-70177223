@@ -1,0 +1,19 @@
+# AI Use Disclosure
+
+## Project
+**Task B3: Predicting Star Ratings of E-Commerce Clothing Reviews**
+
+## AI Tools Used
+ChatGPT was used as an AI assistance tool during this assignment.
+
+## Areas Where AI Assistance Was Used
+- Understanding the assignment requirements.
+- Explaining machine learning concepts and workflow.
+- Assistance with Python code structure and debugging.
+- Organizing the project folders and documentation.
+- Drafting explanations for the project report.
+
+## Student Verification
+The student is responsible for running and checking the notebook, verifying the experimental results, understanding the implementation, and ensuring that the submitted report matches the actual notebook outputs.
+
+AI assistance was used as a support tool and not as a replacement for understanding or verifying the project work.
