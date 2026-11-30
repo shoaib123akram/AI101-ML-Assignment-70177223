@@ -1,0 +1,65 @@
+# Dataset Information – C3 Image Captioning
+
+## 1. Dataset Name
+Flickr8k Image Captioning Dataset
+
+## 2. Dataset Source
+The dataset is available on Kaggle:
+
+https://www.kaggle.com/datasets/adityajn105/flickr8k
+
+## 3. Dataset Description
+Flickr8k is an image captioning dataset containing:
+
+- 8,091 images
+- 5 captions for each image
+- 40,455 total captions
+
+Each image has five human-written captions describing its contents.
+
+## 4. Dataset Download Instructions
+1. Open the Kaggle dataset link provided above.
+2. Download the Flickr8k dataset.
+3. Extract the downloaded ZIP file.
+4. Keep the original image filenames unchanged.
+5. Identify the image folder and captions file after extraction.
+6. Update the dataset paths in the project notebook.
+
+## 5. Dataset Split
+The dataset will be divided into three sets:
+
+- Training: 6,000 images
+- Validation: 1,000 images
+- Testing: 1,091 images
+
+**Important:** The split will be performed by image filename. All five captions belonging to one image must remain in the same split to prevent data leakage.
+
+## 6. Caption Preprocessing
+The captions will be preprocessed using the following steps:
+
+- Convert text to lowercase.
+- Remove punctuation.
+- Add `<start>` token at the beginning.
+- Add `<end>` token at the end.
+- Build a vocabulary from the training captions.
+
+## 7. Data Storage
+The downloaded dataset will be stored locally in the project's data directory or another suitable local location.
+
+The original dataset files will not be uploaded to GitHub because they are large. Only this README file and dataset instructions will be included in the repository.
+
+## 8. Dataset Usage
+The dataset will be used to train and evaluate an image captioning model using:
+
+- A pretrained CNN encoder for image feature extraction.
+- An LSTM decoder for generating captions.
+- BLEU-1, BLEU-2, BLEU-3, and BLEU-4 for evaluation.
+
+## 9. Notes
+- Original image filenames must not be changed.
+- A fixed random seed will be used for reproducibility.
+- Training, validation, and testing images must remain separate.
+- Dataset paths will be configured in the notebook.
+
+**Dataset:** Flickr8k  
+**Project:** C3 – Image Captioning with CNN Encoder and LSTM Decoder
