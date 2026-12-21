@@ -1,0 +1,3521 @@
+{
+  "seed": 42,
+  "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+  "sha256": "b2a4a76a2aedfb8ed415adfc1bfc70b5f202cb00cb72e500766e364c14834014",
+  "shape": [
+    13611,
+    17
+  ],
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRation",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "labels": [
+    "BARBUNYA",
+    "BOMBAY",
+    "CALI",
+    "DERMASON",
+    "HOROZ",
+    "SEKER",
+    "SIRA"
+  ],
+  "missing": {
+    "Area": 0,
+    "Perimeter": 0,
+    "MajorAxisLength": 0,
+    "MinorAxisLength": 0,
+    "AspectRation": 0,
+    "Eccentricity": 0,
+    "ConvexArea": 0,
+    "EquivDiameter": 0,
+    "Extent": 0,
+    "Solidity": 0,
+    "roundness": 0,
+    "Compactness": 0,
+    "ShapeFactor1": 0,
+    "ShapeFactor2": 0,
+    "ShapeFactor3": 0,
+    "ShapeFactor4": 0,
+    "Class": 0
+  },
+  "duplicates": 68,
+  "types": {
+    "Area": "float64",
+    "Perimeter": "float64",
+    "MajorAxisLength": "float64",
+    "MinorAxisLength": "float64",
+    "AspectRation": "float64",
+    "Eccentricity": "float64",
+    "ConvexArea": "float64",
+    "EquivDiameter": "float64",
+    "Extent": "float64",
+    "Solidity": "float64",
+    "roundness": "float64",
+    "Compactness": "float64",
+    "ShapeFactor1": "float64",
+    "ShapeFactor2": "float64",
+    "ShapeFactor3": "float64",
+    "ShapeFactor4": "float64",
+    "Class": "str"
+  },
+  "clean": 13543,
+  "dataset_statistics": [
+    {
+      "feature": "Area",
+      "count": 13611.0,
+      "mean": 53048.284549261625,
+      "std": 29324.095716881944,
+      "min": 20420.0,
+      "25%": 36328.0,
+      "50%": 44652.0,
+      "75%": 61332.0,
+      "max": 254616.0
+    },
+    {
+      "feature": "Perimeter",
+      "count": 13611.0,
+      "mean": 855.283458599662,
+      "std": 214.28969589196143,
+      "min": 524.736,
+      "25%": 703.5234999999999,
+      "50%": 794.9409999999999,
+      "75%": 977.213,
+      "max": 1985.37
+    },
+    {
+      "feature": "MajorAxisLength",
+      "count": 13611.0,
+      "mean": 320.1418673032454,
+      "std": 85.69418595953206,
+      "min": 183.6011650038393,
+      "25%": 253.3036327107013,
+      "50%": 296.88336688673496,
+      "75%": 376.4950124297296,
+      "max": 738.8601534818813
+    },
+    {
+      "feature": "MinorAxisLength",
+      "count": 13611.0,
+      "mean": 202.2707140825082,
+      "std": 44.9700912945554,
+      "min": 122.51265345074418,
+      "25%": 175.8481700385778,
+      "50%": 192.43173331431822,
+      "75%": 217.03174130329975,
+      "max": 460.1984968278401
+    },
+    {
+      "feature": "AspectRation",
+      "count": 13611.0,
+      "mean": 1.583241979017421,
+      "std": 0.24667845568492627,
+      "min": 1.0248675960667681,
+      "25%": 1.432306931834258,
+      "50%": 1.5511236655616438,
+      "75%": 1.7071089270344548,
+      "max": 2.430306446836626
+    },
+    {
+      "feature": "Eccentricity",
+      "count": 13611.0,
+      "mean": 0.7508949293727165,
+      "std": 0.09200176320337733,
+      "min": 0.21895126335356507,
+      "25%": 0.715927745946016,
+      "50%": 0.7644408063975098,
+      "75%": 0.8104659844897781,
+      "max": 0.9114229684680053
+    },
+    {
+      "feature": "ConvexArea",
+      "count": 13611.0,
+      "mean": 53768.20020571596,
+      "std": 29774.91581700001,
+      "min": 20684.0,
+      "25%": 36714.5,
+      "50%": 45178.0,
+      "75%": 62294.0,
+      "max": 263261.0
+    },
+    {
+      "feature": "EquivDiameter",
+      "count": 13611.0,
+      "mean": 253.064219924914,
+      "std": 59.17712014913515,
+      "min": 161.24376423134018,
+      "25%": 215.06800343677347,
+      "50%": 238.4380258086249,
+      "75%": 279.4464667024921,
+      "max": 569.3743583287609
+    },
+    {
+      "feature": "Extent",
+      "count": 13611.0,
+      "mean": 0.7497327873591233,
+      "std": 0.04908636684603899,
+      "min": 0.55531471681117,
+      "25%": 0.7186335273474764,
+      "50%": 0.7598589479870702,
+      "75%": 0.7868514965939105,
+      "max": 0.8661946405648266
+    },
+    {
+      "feature": "Solidity",
+      "count": 13611.0,
+      "mean": 0.9871428435681516,
+      "std": 0.004660379163490263,
+      "min": 0.9192461570857022,
+      "25%": 0.9856703983135917,
+      "50%": 0.9882829984991706,
+      "75%": 0.9900131099788995,
+      "max": 0.9946774999456888
+    },
+    {
+      "feature": "roundness",
+      "count": 13611.0,
+      "mean": 0.8732818313104205,
+      "std": 0.05951988794823967,
+      "min": 0.4896182562412148,
+      "25%": 0.8320963290133829,
+      "50%": 0.8831572891730107,
+      "75%": 0.9168688330108123,
+      "max": 0.9906853996160323
+    },
+    {
+      "feature": "Compactness",
+      "count": 13611.0,
+      "mean": 0.7998636818716444,
+      "std": 0.0617134631204156,
+      "min": 0.6405767589768725,
+      "25%": 0.7624687469949659,
+      "50%": 0.8012766840140727,
+      "75%": 0.8342699107881788,
+      "max": 0.9873029693778109
+    },
+    {
+      "feature": "ShapeFactor1",
+      "count": 13611.0,
+      "mean": 0.006563608510069212,
+      "std": 0.0011279982276084996,
+      "min": 0.0027780126683855494,
+      "25%": 0.005899917411582092,
+      "50%": 0.0066451744589910485,
+      "75%": 0.007271420159446909,
+      "max": 0.010451169324378654
+    },
+    {
+      "feature": "ShapeFactor2",
+      "count": 13611.0,
+      "mean": 0.0017159473344485743,
+      "std": 0.0005958748567323859,
+      "min": 0.0005641690180332927,
+      "25%": 0.0011535202279788705,
+      "50%": 0.001693530977356598,
+      "75%": 0.0021702683011547387,
+      "max": 0.0036649719644516834
+    },
+    {
+      "feature": "ShapeFactor3",
+      "count": 13611.0,
+      "mean": 0.6435901812933447,
+      "std": 0.09899615048070137,
+      "min": 0.41033858414131424,
+      "25%": 0.581358590523898,
+      "50%": 0.642044324344588,
+      "75%": 0.6960062840466322,
+      "max": 0.9747671533422431
+    },
+    {
+      "feature": "ShapeFactor4",
+      "count": 13611.0,
+      "mean": 0.9950633118262984,
+      "std": 0.004366457748728,
+      "min": 0.9476874027098624,
+      "25%": 0.9937028954563084,
+      "50%": 0.9963859376796506,
+      "75%": 0.9978825430406695,
+      "max": 0.9997325300471389
+    }
+  ],
+  "sizes": {
+    "raw": 13611,
+    "clean": 13543,
+    "train": 9480,
+    "validation": 2031,
+    "test": 2032
+  },
+  "counts": [
+    {
+      "variety": "BARBUNYA",
+      "raw": 1322,
+      "clean": 1322,
+      "train": 925,
+      "validation": 199,
+      "test": 198
+    },
+    {
+      "variety": "BOMBAY",
+      "raw": 522,
+      "clean": 522,
+      "train": 366,
+      "validation": 78,
+      "test": 78
+    },
+    {
+      "variety": "CALI",
+      "raw": 1630,
+      "clean": 1630,
+      "train": 1141,
+      "validation": 244,
+      "test": 245
+    },
+    {
+      "variety": "DERMASON",
+      "raw": 3546,
+      "clean": 3546,
+      "train": 2482,
+      "validation": 532,
+      "test": 532
+    },
+    {
+      "variety": "HOROZ",
+      "raw": 1928,
+      "clean": 1860,
+      "train": 1302,
+      "validation": 279,
+      "test": 279
+    },
+    {
+      "variety": "SEKER",
+      "raw": 2027,
+      "clean": 2027,
+      "train": 1419,
+      "validation": 304,
+      "test": 304
+    },
+    {
+      "variety": "SIRA",
+      "raw": 2636,
+      "clean": 2636,
+      "train": 1845,
+      "validation": 395,
+      "test": 396
+    }
+  ],
+  "anova": {
+    "Area": 20325.108166909533,
+    "ConvexArea": 20324.353916000757,
+    "EquivDiameter": 17790.344412612976,
+    "Perimeter": 17174.88815408189,
+    "MinorAxisLength": 15681.768075059026,
+    "MajorAxisLength": 15129.288062372598,
+    "ShapeFactor2": 8537.00742898844,
+    "ShapeFactor1": 8530.074406248792,
+    "AspectRation": 7171.295647417079,
+    "Compactness": 7042.6379815990285,
+    "ShapeFactor3": 6865.768745400374,
+    "Eccentricity": 5784.186336552464,
+    "roundness": 4435.527199706526,
+    "ShapeFactor4": 864.9008483672102,
+    "Solidity": 450.9944187036176,
+    "Extent": 289.7486586881572
+  },
+  "correlation": {
+    "Area": {
+      "Area": 1.0,
+      "Perimeter": 0.9670681833098163,
+      "MajorAxisLength": 0.9322484788665925,
+      "MinorAxisLength": 0.952571080239454,
+      "AspectRation": 0.24271712584695024,
+      "Eccentricity": 0.268250437055804,
+      "ConvexArea": 0.9999409325176238,
+      "EquivDiameter": 0.9850118117691536,
+      "Extent": 0.046092226027241334,
+      "Solidity": -0.19351953181598686,
+      "roundness": -0.3596499827064681,
+      "Compactness": -0.26882239327526647,
+      "ShapeFactor1": -0.849155667704138,
+      "ShapeFactor2": -0.6408809583840276,
+      "ShapeFactor3": -0.27286998031671655,
+      "ShapeFactor4": -0.34758240867210066
+    },
+    "Perimeter": {
+      "Area": 0.9670681833098163,
+      "Perimeter": 1.0,
+      "MajorAxisLength": 0.9777916582459699,
+      "MinorAxisLength": 0.9146101557689335,
+      "AspectRation": 0.3862326297313203,
+      "Eccentricity": 0.39210898674325867,
+      "ConvexArea": 0.9680443777428916,
+      "EquivDiameter": 0.9916426107273629,
+      "Extent": -0.027757518767721426,
+      "Solidity": -0.3003024230644342,
+      "roundness": -0.5483779080035639,
+      "Compactness": -0.40773238526627387,
+      "ShapeFactor1": -0.8664254993677633,
+      "ShapeFactor2": -0.7690508463324982,
+      "ShapeFactor3": -0.4093154388587277,
+      "ShapeFactor4": -0.42196711987316365
+    },
+    "MajorAxisLength": {
+      "Area": 0.9322484788665925,
+      "Perimeter": 0.9777916582459699,
+      "MajorAxisLength": 1.0,
+      "MinorAxisLength": 0.8285625309358892,
+      "AspectRation": 0.5501160999532088,
+      "Eccentricity": 0.5416530118918795,
+      "ConvexArea": 0.9330514797959,
+      "EquivDiameter": 0.9622226937991195,
+      "Extent": -0.08408569214205432,
+      "Solidity": -0.2829251073625801,
+      "roundness": -0.5985464451035414,
+      "Compactness": -0.5679730237209407,
+      "ShapeFactor1": -0.7768314429131205,
+      "ShapeFactor2": -0.8596444669828093,
+      "ShapeFactor3": -0.5677500019849778,
+      "ShapeFactor4": -0.47579537448443165
+    },
+    "MinorAxisLength": {
+      "Area": 0.952571080239454,
+      "Perimeter": 0.9146101557689335,
+      "MajorAxisLength": 0.8285625309358892,
+      "MinorAxisLength": 1.0,
+      "AspectRation": -0.005027769381933654,
+      "Eccentricity": 0.023402663658796688,
+      "ConvexArea": 0.9523387002676311,
+      "EquivDiameter": 0.9493798034907357,
+      "Extent": 0.13674689543607774,
+      "Solidity": -0.15372180987336254,
+      "roundness": -0.21367235639801138,
+      "Compactness": -0.019041978847210733,
+      "ShapeFactor1": -0.9470329866615643,
+      "ShapeFactor2": -0.4758909874627702,
+      "ShapeFactor3": -0.02327342142254511,
+      "ShapeFactor4": -0.256464104917611
+    },
+    "AspectRation": {
+      "Area": 0.24271712584695024,
+      "Perimeter": 0.3862326297313203,
+      "MajorAxisLength": 0.5501160999532088,
+      "MinorAxisLength": -0.005027769381933654,
+      "AspectRation": 1.0,
+      "Eccentricity": 0.9243259048776761,
+      "ConvexArea": 0.24432555164984257,
+      "EquivDiameter": 0.3050717327962313,
+      "Extent": -0.36856135838953336,
+      "Solidity": -0.2706857553919976,
+      "roundness": -0.7702862409708567,
+      "Compactness": -0.9876099566769083,
+      "ShapeFactor1": 0.0192568640303803,
+      "ShapeFactor2": -0.8370373065981973,
+      "ShapeFactor3": -0.9784736298573086,
+      "ShapeFactor4": -0.45198381407018784
+    },
+    "Eccentricity": {
+      "Area": 0.268250437055804,
+      "Perimeter": 0.39210898674325867,
+      "MajorAxisLength": 0.5416530118918795,
+      "MinorAxisLength": 0.023402663658796688,
+      "AspectRation": 0.9243259048776761,
+      "Eccentricity": 1.0,
+      "ConvexArea": 0.2700748962625568,
+      "EquivDiameter": 0.3198997280721789,
+      "Extent": -0.3212314880068912,
+      "Solidity": -0.3011192395993313,
+      "roundness": -0.7271539595541044,
+      "Compactness": -0.9704743940375269,
+      "ShapeFactor1": 0.014873507841643631,
+      "ShapeFactor2": -0.8595535836682399,
+      "ShapeFactor3": -0.9812185295954121,
+      "ShapeFactor4": -0.4498405233034626
+    },
+    "ConvexArea": {
+      "Area": 0.9999409325176238,
+      "Perimeter": 0.9680443777428916,
+      "MajorAxisLength": 0.9330514797959,
+      "MinorAxisLength": 0.9523387002676311,
+      "AspectRation": 0.24432555164984257,
+      "Eccentricity": 0.2700748962625568,
+      "ConvexArea": 1.0,
+      "EquivDiameter": 0.9853015139069434,
+      "Extent": 0.04433094313554308,
+      "Solidity": -0.20303469962833554,
+      "roundness": -0.3641818671066401,
+      "Compactness": -0.27072672129003494,
+      "ShapeFactor1": -0.8491986328934037,
+      "ShapeFactor2": -0.6425238577024006,
+      "ShapeFactor3": -0.2747990178416363,
+      "ShapeFactor4": -0.35394097781752903
+    },
+    "EquivDiameter": {
+      "Area": 0.9850118117691536,
+      "Perimeter": 0.9916426107273629,
+      "MajorAxisLength": 0.9622226937991195,
+      "MinorAxisLength": 0.9493798034907357,
+      "AspectRation": 0.3050717327962313,
+      "Eccentricity": 0.3198997280721789,
+      "ConvexArea": 0.9853015139069434,
+      "EquivDiameter": 1.0,
+      "Extent": 0.020475083735205433,
+      "Solidity": -0.2295805472172447,
+      "roundness": -0.43838559145173794,
+      "Compactness": -0.3288844615457154,
+      "ShapeFactor1": -0.8939474178884881,
+      "ShapeFactor2": -0.7148462937958117,
+      "ShapeFactor3": -0.3315952437921217,
+      "ShapeFactor4": -0.38467276126957733
+    },
+    "Extent": {
+      "Area": 0.046092226027241334,
+      "Perimeter": -0.027757518767721426,
+      "MajorAxisLength": -0.08408569214205432,
+      "MinorAxisLength": 0.13674689543607774,
+      "AspectRation": -0.36856135838953336,
+      "Eccentricity": -0.3212314880068912,
+      "ConvexArea": 0.04433094313554308,
+      "EquivDiameter": 0.020475083735205433,
+      "Extent": 1.0,
+      "Solidity": 0.19084176617984358,
+      "roundness": 0.34256842003324606,
+      "Compactness": 0.3542453333633172,
+      "ShapeFactor1": -0.13280793750322395,
+      "ShapeFactor2": 0.2412500665826289,
+      "ShapeFactor3": 0.34811605109937865,
+      "ShapeFactor4": 0.15246812597887247
+    },
+    "Solidity": {
+      "Area": -0.19351953181598686,
+      "Perimeter": -0.3003024230644342,
+      "MajorAxisLength": -0.2829251073625801,
+      "MinorAxisLength": -0.15372180987336254,
+      "AspectRation": -0.2706857553919976,
+      "Eccentricity": -0.3011192395993313,
+      "ConvexArea": -0.20303469962833554,
+      "EquivDiameter": -0.2295805472172447,
+      "Extent": 0.19084176617984358,
+      "Solidity": 1.0,
+      "roundness": 0.6040464528669274,
+      "Compactness": 0.3073311493807094,
+      "ShapeFactor1": 0.15258342663397328,
+      "ShapeFactor2": 0.34566825180782623,
+      "ShapeFactor3": 0.31127515531924566,
+      "ShapeFactor4": 0.7099358644166042
+    },
+    "roundness": {
+      "Area": -0.3596499827064681,
+      "Perimeter": -0.5483779080035639,
+      "MajorAxisLength": -0.5985464451035414,
+      "MinorAxisLength": -0.21367235639801138,
+      "AspectRation": -0.7702862409708567,
+      "Eccentricity": -0.7271539595541044,
+      "ConvexArea": -0.3641818671066401,
+      "EquivDiameter": -0.43838559145173794,
+      "Extent": 0.34256842003324606,
+      "Solidity": 0.6040464528669274,
+      "roundness": 1.0,
+      "Compactness": 0.7720826455485842,
+      "ShapeFactor1": 0.23453074430990353,
+      "ShapeFactor2": 0.786069840948052,
+      "ShapeFactor3": 0.7673049153754014,
+      "ShapeFactor4": 0.47554824282730807
+    },
+    "Compactness": {
+      "Area": -0.26882239327526647,
+      "Perimeter": -0.40773238526627387,
+      "MajorAxisLength": -0.5679730237209407,
+      "MinorAxisLength": -0.019041978847210733,
+      "AspectRation": -0.9876099566769083,
+      "Eccentricity": -0.9704743940375269,
+      "ConvexArea": -0.27072672129003494,
+      "EquivDiameter": -0.3288844615457154,
+      "Extent": 0.3542453333633172,
+      "Solidity": 0.3073311493807094,
+      "roundness": 0.7720826455485842,
+      "Compactness": 1.0,
+      "ShapeFactor1": -0.004144904256732019,
+      "ShapeFactor2": 0.8682209274924326,
+      "ShapeFactor3": 0.998680834513037,
+      "ShapeFactor4": 0.48640060226830134
+    },
+    "ShapeFactor1": {
+      "Area": -0.849155667704138,
+      "Perimeter": -0.8664254993677633,
+      "MajorAxisLength": -0.7768314429131205,
+      "MinorAxisLength": -0.9470329866615643,
+      "AspectRation": 0.0192568640303803,
+      "Eccentricity": 0.014873507841643631,
+      "ConvexArea": -0.8491986328934037,
+      "EquivDiameter": -0.8939474178884881,
+      "Extent": -0.13280793750322395,
+      "Solidity": 0.15258342663397328,
+      "roundness": 0.23453074430990353,
+      "Compactness": -0.004144904256732019,
+      "ShapeFactor1": 1.0,
+      "ShapeFactor2": 0.4751044567676571,
+      "ShapeFactor3": -0.003092158714136339,
+      "ShapeFactor4": 0.24188927301656404
+    },
+    "ShapeFactor2": {
+      "Area": -0.6408809583840276,
+      "Perimeter": -0.7690508463324982,
+      "MajorAxisLength": -0.8596444669828093,
+      "MinorAxisLength": -0.4758909874627702,
+      "AspectRation": -0.8370373065981973,
+      "Eccentricity": -0.8595535836682399,
+      "ConvexArea": -0.6425238577024006,
+      "EquivDiameter": -0.7148462937958117,
+      "Extent": 0.2412500665826289,
+      "Solidity": 0.34566825180782623,
+      "roundness": 0.786069840948052,
+      "Compactness": 0.8682209274924326,
+      "ShapeFactor1": 0.4751044567676571,
+      "ShapeFactor2": 1.0,
+      "ShapeFactor3": 0.8722635626745571,
+      "ShapeFactor4": 0.5268885030809939
+    },
+    "ShapeFactor3": {
+      "Area": -0.27286998031671655,
+      "Perimeter": -0.4093154388587277,
+      "MajorAxisLength": -0.5677500019849778,
+      "MinorAxisLength": -0.02327342142254511,
+      "AspectRation": -0.9784736298573086,
+      "Eccentricity": -0.9812185295954121,
+      "ConvexArea": -0.2747990178416363,
+      "EquivDiameter": -0.3315952437921217,
+      "Extent": 0.34811605109937865,
+      "Solidity": 0.31127515531924566,
+      "roundness": 0.7673049153754014,
+      "Compactness": 0.998680834513037,
+      "ShapeFactor1": -0.003092158714136339,
+      "ShapeFactor2": 0.8722635626745571,
+      "ShapeFactor3": 1.0,
+      "ShapeFactor4": 0.485879503590275
+    },
+    "ShapeFactor4": {
+      "Area": -0.34758240867210066,
+      "Perimeter": -0.42196711987316365,
+      "MajorAxisLength": -0.47579537448443165,
+      "MinorAxisLength": -0.256464104917611,
+      "AspectRation": -0.45198381407018784,
+      "Eccentricity": -0.4498405233034626,
+      "ConvexArea": -0.35394097781752903,
+      "EquivDiameter": -0.38467276126957733,
+      "Extent": 0.15246812597887247,
+      "Solidity": 0.7099358644166042,
+      "roundness": 0.47554824282730807,
+      "Compactness": 0.48640060226830134,
+      "ShapeFactor1": 0.24188927301656404,
+      "ShapeFactor2": 0.5268885030809939,
+      "ShapeFactor3": 0.485879503590275,
+      "ShapeFactor4": 1.0
+    }
+  },
+  "strong": [
+    [
+      "Area",
+      "ConvexArea",
+      0.9999409325176238
+    ],
+    [
+      "Compactness",
+      "ShapeFactor3",
+      0.998680834513037
+    ],
+    [
+      "Perimeter",
+      "EquivDiameter",
+      0.9916426107273629
+    ],
+    [
+      "AspectRation",
+      "Compactness",
+      -0.9876099566769083
+    ],
+    [
+      "ConvexArea",
+      "EquivDiameter",
+      0.9853015139069434
+    ],
+    [
+      "Area",
+      "EquivDiameter",
+      0.9850118117691536
+    ],
+    [
+      "Eccentricity",
+      "ShapeFactor3",
+      -0.9812185295954121
+    ],
+    [
+      "AspectRation",
+      "ShapeFactor3",
+      -0.9784736298573086
+    ],
+    [
+      "Perimeter",
+      "MajorAxisLength",
+      0.9777916582459699
+    ],
+    [
+      "Eccentricity",
+      "Compactness",
+      -0.9704743940375269
+    ],
+    [
+      "Perimeter",
+      "ConvexArea",
+      0.9680443777428916
+    ],
+    [
+      "Area",
+      "Perimeter",
+      0.9670681833098163
+    ],
+    [
+      "MajorAxisLength",
+      "EquivDiameter",
+      0.9622226937991195
+    ],
+    [
+      "Area",
+      "MinorAxisLength",
+      0.952571080239454
+    ],
+    [
+      "MinorAxisLength",
+      "ConvexArea",
+      0.9523387002676311
+    ]
+  ],
+  "variance": [
+    0.5554430844291399,
+    0.2636798046560727
+  ],
+  "best": "MLP",
+  "trials": [
+    {
+      "model": "LR",
+      "accuracy": 0.9172821270310192,
+      "macro": 0.9272808565624581,
+      "weighted": 0.9173048236323001,
+      "params": {
+        "C": 0.1,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "LR",
+      "accuracy": 0.9202363367799113,
+      "macro": 0.9301871768927288,
+      "weighted": 0.9202906655863092,
+      "params": {
+        "C": 1,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "LR",
+      "accuracy": 0.9217134416543574,
+      "macro": 0.931549426040199,
+      "weighted": 0.921790547824163,
+      "params": {
+        "C": 10,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "LR",
+      "accuracy": 0.9222058099458394,
+      "macro": 0.9326228612973291,
+      "weighted": 0.9223521386751916,
+      "params": {
+        "C": 100,
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "epochs": null,
+      "selected": true
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9281142294436239,
+      "macro": 0.9385511464157835,
+      "weighted": 0.9281359507778798,
+      "params": {
+        "C": 1,
+        "gamma": "scale",
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9187592319054653,
+      "macro": 0.9297628049799487,
+      "weighted": 0.9188294272421601,
+      "params": {
+        "C": 1,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9290989660265879,
+      "macro": 0.9395278170727862,
+      "weighted": 0.9291020055492681,
+      "params": {
+        "C": 1,
+        "gamma": 0.1,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": true
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9281142294436239,
+      "macro": 0.93806472615947,
+      "weighted": 0.9280490390031954,
+      "params": {
+        "C": 10,
+        "gamma": "scale",
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9281142294436239,
+      "macro": 0.9379218370739661,
+      "weighted": 0.928148595597096,
+      "params": {
+        "C": 10,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9271294928606598,
+      "macro": 0.9368743417265051,
+      "weighted": 0.9270261248381232,
+      "params": {
+        "C": 10,
+        "gamma": 0.1,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9281142294436239,
+      "macro": 0.9385452753353293,
+      "weighted": 0.9280258735206863,
+      "params": {
+        "C": 100,
+        "gamma": "scale",
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9276218611521418,
+      "macro": 0.9373271591752713,
+      "weighted": 0.9276668810037781,
+      "params": {
+        "C": 100,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9246676514032496,
+      "macro": 0.9361244905721373,
+      "weighted": 0.9245514733555369,
+      "params": {
+        "C": 100,
+        "gamma": 0.1,
+        "kernel": "rbf"
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "RF",
+      "accuracy": 0.9222058099458394,
+      "macro": 0.9334166740964412,
+      "weighted": 0.9221916654145041,
+      "params": {
+        "n_estimators": 100,
+        "max_depth": 12,
+        "min_samples_split": 4,
+        "min_samples_leaf": 2
+      },
+      "epochs": null,
+      "selected": true
+    },
+    {
+      "model": "RF",
+      "accuracy": 0.9207287050713934,
+      "macro": 0.933073862347997,
+      "weighted": 0.9206879361003824,
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "RF",
+      "accuracy": 0.9212210733628754,
+      "macro": 0.9326640622984357,
+      "weighted": 0.9211775968240848,
+      "params": {
+        "n_estimators": 200,
+        "max_depth": null,
+        "min_samples_split": 4,
+        "min_samples_leaf": 1
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "RF",
+      "accuracy": 0.9207287050713934,
+      "macro": 0.9319339825231828,
+      "weighted": 0.9205940149996903,
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 18,
+        "min_samples_split": 2,
+        "min_samples_leaf": 2
+      },
+      "epochs": null,
+      "selected": false
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.9251600196947316,
+      "macro": 0.9357243827040137,
+      "weighted": 0.9251037065041455,
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.0001,
+        "learning_rate_init": 0.003,
+        "max_iter": 400,
+        "solver": "adam",
+        "batch_size": 128,
+        "activation": "relu",
+        "early_stopping": false
+      },
+      "epochs": 134,
+      "selected": false
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.930083702609552,
+      "macro": 0.9401861063366397,
+      "weighted": 0.9298926606171525,
+      "params": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001,
+        "learning_rate_init": 0.002,
+        "max_iter": 500,
+        "solver": "adam",
+        "batch_size": 128,
+        "activation": "relu",
+        "early_stopping": false
+      },
+      "epochs": 169,
+      "selected": true
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.9266371245691778,
+      "macro": 0.937400067268044,
+      "weighted": 0.9268929634331297,
+      "params": {
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "learning_rate_init": 0.001,
+        "max_iter": 500,
+        "solver": "adam",
+        "batch_size": 128,
+        "activation": "relu",
+        "early_stopping": false
+      },
+      "epochs": 147,
+      "selected": false
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.9251600196947316,
+      "macro": 0.9357199462945778,
+      "weighted": 0.9251892535525161,
+      "params": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.01,
+        "learning_rate_init": 0.003,
+        "max_iter": 400,
+        "solver": "adam",
+        "batch_size": 128,
+        "activation": "relu",
+        "early_stopping": false
+      },
+      "epochs": 127,
+      "selected": false
+    }
+  ],
+  "settings": {
+    "LR": {
+      "C": 100,
+      "max_iter": 2000,
+      "solver": "lbfgs"
+    },
+    "SVM": {
+      "C": 1,
+      "gamma": 0.1,
+      "kernel": "rbf"
+    },
+    "RF": {
+      "n_estimators": 100,
+      "max_depth": 12,
+      "min_samples_split": 4,
+      "min_samples_leaf": 2
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        64
+      ],
+      "alpha": 0.001,
+      "learning_rate_init": 0.002,
+      "max_iter": 500,
+      "solver": "adam",
+      "batch_size": 128,
+      "activation": "relu",
+      "early_stopping": false
+    }
+  },
+  "validation": {
+    "LR": {
+      "accuracy": 0.9222058099458394,
+      "macro": 0.9326228612973291,
+      "weighted": 0.9223521386751916,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9312169312169312,
+          "recall": 0.8844221105527639,
+          "f1-score": 0.9072164948453608,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9203187250996016,
+          "recall": 0.9467213114754098,
+          "f1-score": 0.9333333333333333,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9325626204238922,
+          "recall": 0.9097744360902256,
+          "f1-score": 0.9210275927687916,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9666666666666667,
+          "recall": 0.9354838709677419,
+          "f1-score": 0.9508196721311475,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9265175718849841,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.940032414910859,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8588807785888077,
+          "recall": 0.8936708860759494,
+          "f1-score": 0.8759305210918115,
+          "support": 395.0
+        },
+        "accuracy": 0.9222058099458394,
+        "macro avg": {
+          "precision": 0.9337376134115548,
+          "recall": 0.9320028547975919,
+          "f1-score": 0.9326228612973291,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9229997546516971,
+          "recall": 0.9222058099458394,
+          "f1-score": 0.9223521386751916,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          176,
+          0,
+          14,
+          0,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          231,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          484,
+          0,
+          10,
+          38
+        ],
+        [
+          0,
+          0,
+          6,
+          4,
+          261,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          0,
+          4,
+          0,
+          290,
+          6
+        ],
+        [
+          2,
+          0,
+          0,
+          27,
+          5,
+          8,
+          353
+        ]
+      ]
+    },
+    "SVM": {
+      "accuracy": 0.9290989660265879,
+      "macro": 0.9395278170727862,
+      "weighted": 0.9291020055492681,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9468085106382979,
+          "recall": 0.8944723618090452,
+          "f1-score": 0.9198966408268734,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.936,
+          "recall": 0.9590163934426229,
+          "f1-score": 0.9473684210526315,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9246704331450094,
+          "recall": 0.9229323308270677,
+          "f1-score": 0.9238005644402634,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9671532846715328,
+          "recall": 0.9498207885304659,
+          "f1-score": 0.9584086799276673,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.932475884244373,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.943089430894309,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8796992481203008,
+          "recall": 0.8886075949367088,
+          "f1-score": 0.8841309823677582,
+          "support": 395.0
+        },
+        "accuracy": 0.9290989660265879,
+        "macro avg": {
+          "precision": 0.9409724801170735,
+          "recall": 0.9383995482809947,
+          "f1-score": 0.9395278170727862,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9293516505619558,
+          "recall": 0.9290989660265879,
+          "f1-score": 0.9291020055492681,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          178,
+          0,
+          14,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          234,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          491,
+          0,
+          11,
+          30
+        ],
+        [
+          0,
+          0,
+          2,
+          5,
+          265,
+          0,
+          7
+        ],
+        [
+          2,
+          0,
+          0,
+          5,
+          0,
+          290,
+          7
+        ],
+        [
+          4,
+          0,
+          0,
+          30,
+          4,
+          6,
+          351
+        ]
+      ]
+    },
+    "RF": {
+      "accuracy": 0.9222058099458394,
+      "macro": 0.9334166740964412,
+      "weighted": 0.9221916654145041,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9408602150537635,
+          "recall": 0.8793969849246231,
+          "f1-score": 0.9090909090909091,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9352226720647774,
+          "recall": 0.9467213114754098,
+          "f1-score": 0.9409368635437881,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.914179104477612,
+          "recall": 0.9210526315789473,
+          "f1-score": 0.9176029962546817,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9633699633699634,
+          "recall": 0.942652329749104,
+          "f1-score": 0.9528985507246377,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9297124600638977,
+          "recall": 0.9572368421052632,
+          "f1-score": 0.9432739059967585,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8668341708542714,
+          "recall": 0.8734177215189873,
+          "f1-score": 0.8701134930643127,
+          "support": 395.0
+        },
+        "accuracy": 0.9222058099458394,
+        "macro avg": {
+          "precision": 0.9357397979834693,
+          "recall": 0.931496831621762,
+          "f1-score": 0.9334166740964412,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9224919268777332,
+          "recall": 0.9222058099458394,
+          "f1-score": 0.9221916654145041,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          175,
+          0,
+          14,
+          0,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          231,
+          0,
+          5,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          490,
+          0,
+          11,
+          31
+        ],
+        [
+          1,
+          0,
+          2,
+          4,
+          263,
+          0,
+          9
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          0,
+          291,
+          7
+        ],
+        [
+          4,
+          0,
+          0,
+          37,
+          3,
+          6,
+          345
+        ]
+      ]
+    },
+    "MLP": {
+      "accuracy": 0.930083702609552,
+      "macro": 0.9401861063366397,
+      "weighted": 0.9298926606171525,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9424083769633508,
+          "recall": 0.9045226130653267,
+          "f1-score": 0.9230769230769231,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9395161290322581,
+          "recall": 0.9549180327868853,
+          "f1-score": 0.9471544715447154,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9140767824497258,
+          "recall": 0.9398496240601504,
+          "f1-score": 0.9267840593141798,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9635036496350365,
+          "recall": 0.946236559139785,
+          "f1-score": 0.9547920433996383,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9358974358974359,
+          "recall": 0.9605263157894737,
+          "f1-score": 0.948051948051948,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8976377952755905,
+          "recall": 0.8658227848101265,
+          "f1-score": 0.8814432989690721,
+          "support": 395.0
+        },
+        "accuracy": 0.930083702609552,
+        "macro avg": {
+          "precision": 0.941862881321914,
+          "recall": 0.9388394185216783,
+          "f1-score": 0.9401861063366397,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9300676113528735,
+          "recall": 0.930083702609552,
+          "f1-score": 0.9298926606171525,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          180,
+          0,
+          12,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          233,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          500,
+          0,
+          9,
+          23
+        ],
+        [
+          0,
+          0,
+          3,
+          5,
+          264,
+          0,
+          7
+        ],
+        [
+          1,
+          0,
+          0,
+          6,
+          0,
+          292,
+          5
+        ],
+        [
+          5,
+          0,
+          0,
+          36,
+          5,
+          7,
+          342
+        ]
+      ]
+    },
+    "Balanced LR": {
+      "accuracy": 0.9148202855736091,
+      "macro": 0.9272152603624676,
+      "weighted": 0.9150849016431205,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9128205128205128,
+          "recall": 0.8944723618090452,
+          "f1-score": 0.9035532994923858,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9098039215686274,
+          "recall": 0.9508196721311475,
+          "f1-score": 0.9298597194388778,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9451219512195121,
+          "recall": 0.8740601503759399,
+          "f1-score": 0.908203125,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9632352941176471,
+          "recall": 0.9390681003584229,
+          "f1-score": 0.9509981851179673,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9171974522292994,
+          "recall": 0.9473684210526315,
+          "f1-score": 0.9320388349514563,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8352941176470589,
+          "recall": 0.8987341772151899,
+          "f1-score": 0.8658536585365854,
+          "support": 395.0
+        },
+        "accuracy": 0.9148202855736091,
+        "macro avg": {
+          "precision": 0.9262104642289509,
+          "recall": 0.9292175547060539,
+          "f1-score": 0.9272152603624676,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9167701457262071,
+          "recall": 0.9148202855736091,
+          "f1-score": 0.9150849016431205,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          178,
+          0,
+          15,
+          0,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          232,
+          0,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          465,
+          0,
+          12,
+          55
+        ],
+        [
+          0,
+          0,
+          7,
+          4,
+          262,
+          0,
+          6
+        ],
+        [
+          6,
+          0,
+          0,
+          4,
+          0,
+          288,
+          6
+        ],
+        [
+          4,
+          0,
+          1,
+          19,
+          7,
+          9,
+          355
+        ]
+      ]
+    },
+    "PC2": {
+      "accuracy": 0.8749384539635647,
+      "macro": 0.8716796690863695,
+      "weighted": 0.8730230637006475,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.7876712328767124,
+          "recall": 0.5778894472361809,
+          "f1-score": 0.6666666666666666,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.7368421052631579,
+          "recall": 0.860655737704918,
+          "f1-score": 0.7939508506616257,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9007352941176471,
+          "recall": 0.9210526315789473,
+          "f1-score": 0.9107806691449815,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9523809523809523,
+          "recall": 0.931899641577061,
+          "f1-score": 0.9420289855072463,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9313725490196079,
+          "recall": 0.9375,
+          "f1-score": 0.9344262295081968,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.849624060150376,
+          "recall": 0.8582278481012658,
+          "f1-score": 0.853904282115869,
+          "support": 395.0
+        },
+        "accuracy": 0.8749384539635647,
+        "macro avg": {
+          "precision": 0.8798037419726362,
+          "recall": 0.8696036151711962,
+          "f1-score": 0.8716796690863695,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.8755195814243768,
+          "recall": 0.8749384539635647,
+          "f1-score": 0.8730230637006475,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          115,
+          0,
+          71,
+          0,
+          1,
+          3,
+          9
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          0,
+          210,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          490,
+          1,
+          7,
+          34
+        ],
+        [
+          1,
+          0,
+          4,
+          7,
+          260,
+          0,
+          7
+        ],
+        [
+          2,
+          0,
+          0,
+          7,
+          0,
+          285,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          7,
+          9,
+          339
+        ]
+      ]
+    },
+    "PC4": {
+      "accuracy": 0.9005416051206302,
+      "macro": 0.9066436631789058,
+      "weighted": 0.9005019002902489,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.8378378378378378,
+          "recall": 0.7788944723618091,
+          "f1-score": 0.8072916666666666,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.8770491803278688,
+          "recall": 0.8770491803278688,
+          "f1-score": 0.8770491803278688,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9296875,
+          "recall": 0.8947368421052632,
+          "f1-score": 0.9118773946360154,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.96,
+          "recall": 0.946236559139785,
+          "f1-score": 0.9530685920577617,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9169329073482428,
+          "recall": 0.944078947368421,
+          "f1-score": 0.9303079416531604,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8372641509433962,
+          "recall": 0.8987341772151899,
+          "f1-score": 0.8669108669108669,
+          "support": 395.0
+        },
+        "accuracy": 0.9005416051206302,
+        "macro avg": {
+          "precision": 0.9083959394939064,
+          "recall": 0.905675739788334,
+          "f1-score": 0.9066436631789058,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9013443737992305,
+          "recall": 0.9005416051206302,
+          "f1-score": 0.9005019002902489,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          155,
+          0,
+          30,
+          0,
+          2,
+          3,
+          9
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          22,
+          0,
+          214,
+          0,
+          5,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          476,
+          0,
+          12,
+          44
+        ],
+        [
+          2,
+          0,
+          0,
+          5,
+          264,
+          0,
+          8
+        ],
+        [
+          4,
+          0,
+          0,
+          6,
+          0,
+          287,
+          7
+        ],
+        [
+          2,
+          0,
+          0,
+          25,
+          4,
+          9,
+          355
+        ]
+      ]
+    },
+    "PC8": {
+      "accuracy": 0.9276218611521418,
+      "macro": 0.9373288083582229,
+      "weighted": 0.9274869441228271,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9322916666666666,
+          "recall": 0.8994974874371859,
+          "f1-score": 0.9156010230179028,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9354838709677419,
+          "recall": 0.9508196721311475,
+          "f1-score": 0.943089430894309,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9188191881918819,
+          "recall": 0.9360902255639098,
+          "f1-score": 0.9273743016759777,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9562043795620438,
+          "recall": 0.9390681003584229,
+          "f1-score": 0.9475587703435805,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9387096774193548,
+          "recall": 0.9572368421052632,
+          "f1-score": 0.9478827361563518,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8708860759493671,
+          "f1-score": 0.8797953964194374,
+          "support": 395.0
+        },
+        "accuracy": 0.9276218611521418,
+        "macro avg": {
+          "precision": 0.9386282388137968,
+          "recall": 0.9362283433636137,
+          "f1-score": 0.9373288083582229,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.927550856349228,
+          "recall": 0.9276218611521418,
+          "f1-score": 0.9274869441228271,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          179,
+          0,
+          12,
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          232,
+          0,
+          5,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          498,
+          0,
+          8,
+          26
+        ],
+        [
+          0,
+          0,
+          4,
+          5,
+          262,
+          0,
+          8
+        ],
+        [
+          3,
+          0,
+          0,
+          6,
+          0,
+          291,
+          4
+        ],
+        [
+          5,
+          0,
+          0,
+          33,
+          6,
+          7,
+          344
+        ]
+      ]
+    },
+    "PC16": {
+      "accuracy": 0.9281142294436239,
+      "macro": 0.9385086334842399,
+      "weighted": 0.9281618449240526,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.93717277486911,
+          "recall": 0.8994974874371859,
+          "f1-score": 0.9179487179487179,
+          "support": 199.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9322709163346613,
+          "recall": 0.9590163934426229,
+          "f1-score": 0.9454545454545454,
+          "support": 244.0
+        },
+        "DERMASON": {
+          "precision": 0.9278937381404174,
+          "recall": 0.9191729323308271,
+          "f1-score": 0.9235127478753541,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9598540145985401,
+          "recall": 0.942652329749104,
+          "f1-score": 0.9511754068716094,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9446254071661238,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.9492635024549918,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8734491315136477,
+          "recall": 0.8911392405063291,
+          "f1-score": 0.8822055137844611,
+          "support": 395.0
+        },
+        "accuracy": 0.9281142294436239,
+        "macro avg": {
+          "precision": 0.9393237118032143,
+          "recall": 0.9379179645553031,
+          "f1-score": 0.9385086334842399,
+          "support": 2031.0
+        },
+        "weighted avg": {
+          "precision": 0.9284041138723276,
+          "recall": 0.9281142294436239,
+          "f1-score": 0.9281618449240526,
+          "support": 2031.0
+        }
+      },
+      "matrix": [
+        [
+          179,
+          0,
+          13,
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          234,
+          0,
+          4,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          489,
+          0,
+          9,
+          34
+        ],
+        [
+          0,
+          0,
+          4,
+          5,
+          263,
+          0,
+          7
+        ],
+        [
+          3,
+          0,
+          0,
+          5,
+          0,
+          290,
+          6
+        ],
+        [
+          5,
+          0,
+          0,
+          28,
+          6,
+          4,
+          352
+        ]
+      ]
+    }
+  },
+  "epochs": 169,
+  "target": 0.9213823842099069,
+  "chosen": 8,
+  "test": {
+    "LR": {
+      "accuracy": 0.921751968503937,
+      "macro": 0.9350075562685881,
+      "weighted": 0.9218794624889953,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.934010152284264,
+          "recall": 0.9292929292929293,
+          "f1-score": 0.9316455696202531,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9346938775510204,
+          "recall": 0.9346938775510204,
+          "f1-score": 0.9346938775510204,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9226305609284333,
+          "recall": 0.8966165413533834,
+          "f1-score": 0.909437559580553,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9532374100719424,
+          "recall": 0.9498207885304659,
+          "f1-score": 0.9515260323159784,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9446254071661238,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.9492635024549918,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8536585365853658,
+          "recall": 0.8838383838383839,
+          "f1-score": 0.8684863523573201,
+          "support": 396.0
+        },
+        "accuracy": 0.921751968503937,
+        "macro avg": {
+          "precision": 0.9346937063695927,
+          "recall": 0.9354585555696051,
+          "f1-score": 0.9350075562685881,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.922215359371353,
+          "recall": 0.921751968503937,
+          "f1-score": 0.9218794624889953,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          184,
+          0,
+          6,
+          0,
+          1,
+          5,
+          2
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          229,
+          0,
+          4,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          477,
+          0,
+          9,
+          46
+        ],
+        [
+          1,
+          0,
+          9,
+          2,
+          265,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          0,
+          290,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          34,
+          8,
+          3,
+          350
+        ]
+      ]
+    },
+    "SVM": {
+      "accuracy": 0.9212598425196851,
+      "macro": 0.9349944621432213,
+      "weighted": 0.9213585662040721,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9430051813471503,
+          "recall": 0.9191919191919192,
+          "f1-score": 0.9309462915601023,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9428571428571428,
+          "recall": 0.9428571428571428,
+          "f1-score": 0.9428571428571428,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9125475285171103,
+          "recall": 0.9022556390977443,
+          "f1-score": 0.9073724007561437,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9466192170818505,
+          "recall": 0.953405017921147,
+          "f1-score": 0.95,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9473684210526315,
+          "recall": 0.9473684210526315,
+          "f1-score": 0.9473684210526315,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8567901234567902,
+          "recall": 0.8762626262626263,
+          "f1-score": 0.8664169787765293,
+          "support": 396.0
+        },
+        "accuracy": 0.9212598425196851,
+        "macro avg": {
+          "precision": 0.9355982306160965,
+          "recall": 0.9344772523404588,
+          "f1-score": 0.9349944621432213,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.9215482094156316,
+          "recall": 0.9212598425196851,
+          "f1-score": 0.9213585662040721,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          182,
+          0,
+          7,
+          0,
+          1,
+          5,
+          3
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          231,
+          0,
+          6,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          480,
+          0,
+          9,
+          43
+        ],
+        [
+          1,
+          0,
+          7,
+          2,
+          266,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          5,
+          0,
+          288,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          39,
+          8,
+          2,
+          347
+        ]
+      ]
+    },
+    "RF": {
+      "accuracy": 0.9183070866141733,
+      "macro": 0.9310662837610382,
+      "weighted": 0.918318261448003,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.92,
+          "recall": 0.9292929292929293,
+          "f1-score": 0.9246231155778895,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9375,
+          "recall": 0.9183673469387755,
+          "f1-score": 0.9278350515463918,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9116541353383458,
+          "recall": 0.9116541353383458,
+          "f1-score": 0.9116541353383458,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9498207885304659,
+          "recall": 0.9498207885304659,
+          "f1-score": 0.9498207885304659,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9379084967320261,
+          "recall": 0.944078947368421,
+          "f1-score": 0.940983606557377,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8614609571788413,
+          "recall": 0.8636363636363636,
+          "f1-score": 0.862547288776797,
+          "support": 396.0
+        },
+        "accuracy": 0.9183070866141733,
+        "macro avg": {
+          "precision": 0.9311920539685257,
+          "recall": 0.9309786444436144,
+          "f1-score": 0.9310662837610382,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.9183613297486993,
+          "recall": 0.9183070866141733,
+          "f1-score": 0.918318261448003,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          184,
+          0,
+          6,
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          225,
+          0,
+          5,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          485,
+          0,
+          11,
+          36
+        ],
+        [
+          1,
+          0,
+          9,
+          2,
+          265,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          0,
+          287,
+          11
+        ],
+        [
+          1,
+          0,
+          0,
+          41,
+          8,
+          4,
+          342
+        ]
+      ]
+    },
+    "MLP": {
+      "accuracy": 0.922244094488189,
+      "macro": 0.9352973237851422,
+      "weighted": 0.9221348205601604,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.93,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9346733668341709,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9458333333333333,
+          "recall": 0.926530612244898,
+          "f1-score": 0.9360824742268041,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9040590405904059,
+          "recall": 0.9210526315789473,
+          "f1-score": 0.9124767225325885,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9464285714285714,
+          "recall": 0.9498207885304659,
+          "f1-score": 0.9481216457960644,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9508196721311475,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.9523809523809523,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8733850129198967,
+          "recall": 0.8535353535353535,
+          "f1-score": 0.8633461047254151,
+          "support": 396.0
+        },
+        "accuracy": 0.922244094488189,
+        "macro avg": {
+          "precision": 0.9357893757719078,
+          "recall": 0.9348972419578082,
+          "f1-score": 0.9352973237851422,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.9221416304790757,
+          "recall": 0.922244094488189,
+          "f1-score": 0.9221348205601604,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          186,
+          0,
+          3,
+          1,
+          1,
+          5,
+          2
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          11,
+          0,
+          227,
+          0,
+          5,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          490,
+          0,
+          7,
+          35
+        ],
+        [
+          2,
+          0,
+          8,
+          2,
+          265,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          4,
+          0,
+          290,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          45,
+          9,
+          3,
+          338
+        ]
+      ]
+    },
+    "Balanced LR": {
+      "accuracy": 0.9168307086614174,
+      "macro": 0.9318547219274944,
+      "weighted": 0.9170853450015225,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.934010152284264,
+          "recall": 0.9292929292929293,
+          "f1-score": 0.9316455696202531,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9346938775510204,
+          "recall": 0.9346938775510204,
+          "f1-score": 0.9346938775510204,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9333333333333333,
+          "recall": 0.868421052631579,
+          "f1-score": 0.8997078870496592,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9466192170818505,
+          "recall": 0.953405017921147,
+          "f1-score": 0.95,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9415584415584416,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.9477124183006536,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8271028037383178,
+          "recall": 0.8939393939393939,
+          "f1-score": 0.8592233009708737,
+          "support": 396.0
+        },
+        "accuracy": 0.9168307086614174,
+        "macro avg": {
+          "precision": 0.931045403649604,
+          "recall": 0.933385662822446,
+          "f1-score": 0.9318547219274944,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.9184746956523594,
+          "recall": 0.9168307086614174,
+          "f1-score": 0.9170853450015225,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          184,
+          0,
+          6,
+          0,
+          1,
+          5,
+          2
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          229,
+          0,
+          4,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          462,
+          0,
+          10,
+          60
+        ],
+        [
+          1,
+          0,
+          8,
+          2,
+          266,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          0,
+          290,
+          8
+        ],
+        [
+          0,
+          0,
+          2,
+          27,
+          10,
+          3,
+          354
+        ]
+      ]
+    },
+    "PC2": {
+      "accuracy": 0.8695866141732284,
+      "macro": 0.8659255666441013,
+      "weighted": 0.8680092710411516,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.756578947368421,
+          "recall": 0.5808080808080808,
+          "f1-score": 0.6571428571428571,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.7173144876325088,
+          "recall": 0.8285714285714286,
+          "f1-score": 0.7689393939393939,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.908411214953271,
+          "recall": 0.9135338345864662,
+          "f1-score": 0.9109653233364574,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9293286219081273,
+          "recall": 0.942652329749104,
+          "f1-score": 0.9359430604982206,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.940983606557377,
+          "recall": 0.944078947368421,
+          "f1-score": 0.9425287356321839,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8459595959595959,
+          "recall": 0.8459595959595959,
+          "f1-score": 0.8459595959595959,
+          "support": 396.0
+        },
+        "accuracy": 0.8695866141732284,
+        "macro avg": {
+          "precision": 0.8712252106256145,
+          "recall": 0.8650863167204424,
+          "f1-score": 0.8659255666441013,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.8696659199359558,
+          "recall": 0.8695866141732284,
+          "f1-score": 0.8680092710411516,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          115,
+          0,
+          70,
+          0,
+          1,
+          4,
+          8
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          34,
+          0,
+          203,
+          0,
+          5,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          486,
+          1,
+          10,
+          35
+        ],
+        [
+          0,
+          0,
+          10,
+          2,
+          263,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          0,
+          287,
+          11
+        ],
+        [
+          1,
+          0,
+          0,
+          43,
+          13,
+          4,
+          335
+        ]
+      ]
+    },
+    "PC4": {
+      "accuracy": 0.8887795275590551,
+      "macro": 0.8933318422479611,
+      "weighted": 0.8886968485221554,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.8043478260869565,
+          "recall": 0.7474747474747475,
+          "f1-score": 0.774869109947644,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.8095238095238095,
+          "recall": 0.8326530612244898,
+          "f1-score": 0.8209255533199196,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9270216962524654,
+          "recall": 0.8834586466165414,
+          "f1-score": 0.904716073147257,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9432624113475178,
+          "recall": 0.953405017921147,
+          "f1-score": 0.948306595365419,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9415584415584416,
+          "recall": 0.9539473684210527,
+          "f1-score": 0.9477124183006536,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.831353919239905,
+          "recall": 0.8838383838383839,
+          "f1-score": 0.8567931456548348,
+          "support": 396.0
+        },
+        "accuracy": 0.8887795275590551,
+        "macro avg": {
+          "precision": 0.8938668720012994,
+          "recall": 0.8935396036423374,
+          "f1-score": 0.8933318422479611,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.8894635218127895,
+          "recall": 0.8887795275590551,
+          "f1-score": 0.8886968485221554,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          148,
+          0,
+          39,
+          0,
+          0,
+          4,
+          7
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          204,
+          0,
+          6,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          470,
+          0,
+          13,
+          49
+        ],
+        [
+          1,
+          0,
+          8,
+          2,
+          266,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0,
+          290,
+          10
+        ],
+        [
+          2,
+          0,
+          1,
+          32,
+          10,
+          1,
+          350
+        ]
+      ]
+    },
+    "PC8": {
+      "accuracy": 0.9266732283464567,
+      "macro": 0.9383325295240444,
+      "weighted": 0.926510716314968,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.93,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9346733668341709,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9458333333333333,
+          "recall": 0.926530612244898,
+          "f1-score": 0.9360824742268041,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.9144981412639405,
+          "recall": 0.924812030075188,
+          "f1-score": 0.9196261682242991,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9432624113475178,
+          "recall": 0.953405017921147,
+          "f1-score": 0.948306595365419,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9512987012987013,
+          "recall": 0.9638157894736842,
+          "f1-score": 0.9575163398692811,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.883419689119171,
+          "recall": 0.8611111111111112,
+          "f1-score": 0.8721227621483376,
+          "support": 396.0
+        },
+        "accuracy": 0.9266732283464567,
+        "macro avg": {
+          "precision": 0.9383303251946664,
+          "recall": 0.9384383571742811,
+          "f1-score": 0.9383325295240444,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.926467220802676,
+          "recall": 0.9266732283464567,
+          "f1-score": 0.926510716314968,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          186,
+          0,
+          4,
+          0,
+          2,
+          5,
+          1
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          227,
+          0,
+          6,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          492,
+          0,
+          6,
+          34
+        ],
+        [
+          3,
+          0,
+          6,
+          2,
+          266,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          0,
+          293,
+          6
+        ],
+        [
+          0,
+          0,
+          2,
+          41,
+          8,
+          4,
+          341
+        ]
+      ]
+    },
+    "PC16": {
+      "accuracy": 0.922244094488189,
+      "macro": 0.9354173758415667,
+      "weighted": 0.9224786820924528,
+      "report": {
+        "BARBUNYA": {
+          "precision": 0.9441624365482234,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9417721518987342,
+          "support": 198.0
+        },
+        "BOMBAY": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 78.0
+        },
+        "CALI": {
+          "precision": 0.9344262295081968,
+          "recall": 0.9306122448979591,
+          "f1-score": 0.9325153374233128,
+          "support": 245.0
+        },
+        "DERMASON": {
+          "precision": 0.925,
+          "recall": 0.9041353383458647,
+          "f1-score": 0.9144486692015209,
+          "support": 532.0
+        },
+        "HOROZ": {
+          "precision": 0.9395017793594306,
+          "recall": 0.946236559139785,
+          "f1-score": 0.9428571428571428,
+          "support": 279.0
+        },
+        "SEKER": {
+          "precision": 0.9565217391304348,
+          "recall": 0.9407894736842105,
+          "f1-score": 0.9485903814262023,
+          "support": 304.0
+        },
+        "SIRA": {
+          "precision": 0.8498789346246973,
+          "recall": 0.8863636363636364,
+          "f1-score": 0.8677379480840544,
+          "support": 396.0
+        },
+        "accuracy": 0.922244094488189,
+        "macro avg": {
+          "precision": 0.9356415884529975,
+          "recall": 0.9353615988321994,
+          "f1-score": 0.9354173758415667,
+          "support": 2032.0
+        },
+        "weighted avg": {
+          "precision": 0.9229499271232136,
+          "recall": 0.922244094488189,
+          "f1-score": 0.9224786820924528,
+          "support": 2032.0
+        }
+      },
+      "matrix": [
+        [
+          186,
+          0,
+          4,
+          0,
+          2,
+          5,
+          1
+        ],
+        [
+          0,
+          78,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          0,
+          228,
+          0,
+          7,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          481,
+          0,
+          6,
+          45
+        ],
+        [
+          2,
+          0,
+          9,
+          2,
+          264,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          4,
+          0,
+          286,
+          12
+        ],
+        [
+          0,
+          0,
+          2,
+          33,
+          8,
+          2,
+          351
+        ]
+      ]
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "LR",
+      "accuracy": 0.921751968503937,
+      "macro": 0.9350075562685881,
+      "weighted": 0.9218794624889953
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.9212598425196851,
+      "macro": 0.9349944621432213,
+      "weighted": 0.9213585662040721
+    },
+    {
+      "model": "RF",
+      "accuracy": 0.9183070866141733,
+      "macro": 0.9310662837610382,
+      "weighted": 0.918318261448003
+    },
+    {
+      "model": "MLP",
+      "accuracy": 0.922244094488189,
+      "macro": 0.9352973237851422,
+      "weighted": 0.9221348205601604
+    }
+  ],
+  "weight": [
+    {
+      "model": "LR",
+      "accuracy": 0.921751968503937,
+      "macro": 0.9350075562685881,
+      "weighted": 0.9218794624889953,
+      "minority": "BOMBAY",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 78.0
+    },
+    {
+      "model": "Balanced LR",
+      "accuracy": 0.9168307086614174,
+      "macro": 0.9318547219274944,
+      "weighted": 0.9170853450015225,
+      "minority": "BOMBAY",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 78.0
+    }
+  ],
+  "pca": [
+    {
+      "k": 2,
+      "validation": 0.8716796690863695,
+      "model": "PC2",
+      "accuracy": 0.8695866141732284,
+      "macro": 0.8659255666441013,
+      "weighted": 0.8680092710411516
+    },
+    {
+      "k": 4,
+      "validation": 0.9066436631789058,
+      "model": "PC4",
+      "accuracy": 0.8887795275590551,
+      "macro": 0.8933318422479611,
+      "weighted": 0.8886968485221554
+    },
+    {
+      "k": 8,
+      "validation": 0.9373288083582229,
+      "model": "PC8",
+      "accuracy": 0.9266732283464567,
+      "macro": 0.9383325295240444,
+      "weighted": 0.926510716314968
+    },
+    {
+      "k": 16,
+      "validation": 0.9385086334842399,
+      "model": "PC16",
+      "accuracy": 0.922244094488189,
+      "macro": 0.9354173758415667,
+      "weighted": 0.9224786820924528
+    }
+  ],
+  "pair": [
+    "DERMASON",
+    "SIRA"
+  ],
+  "directions": [
+    35,
+    45
+  ],
+  "quartiles": {
+    "Area": {
+      "DERMASON": [
+        28597.5,
+        31852.5,
+        35485.5
+      ],
+      "SIRA": [
+        41727.0,
+        44691.0,
+        47975.0
+      ]
+    },
+    "Compactness": {
+      "DERMASON": [
+        0.801903988577797,
+        0.819620770615658,
+        0.8363746152370444
+      ],
+      "SIRA": [
+        0.7821091975629366,
+        0.7982519809627049,
+        0.8143865139205172
+      ]
+    },
+    "MajorAxisLength": {
+      "DERMASON": [
+        231.65825829628136,
+        246.30378886588667,
+        261.04304118403013
+      ],
+      "SIRA": [
+        285.3607789913197,
+        298.94346001242315,
+        313.2780237539355
+      ]
+    },
+    "roundness": {
+      "DERMASON": [
+        0.8971693902567395,
+        0.9124889030284734,
+        0.9252624821321391
+      ],
+      "SIRA": [
+        0.8714790866231734,
+        0.8867325546469966,
+        0.8999536536455204
+      ]
+    }
+  },
+  "examples": [
+    {
+      "row": 13463,
+      "Class": "DERMASON",
+      "predicted": "SIRA",
+      "Area": 40358.0,
+      "Compactness": 0.8455942039801742,
+      "MajorAxisLength": 268.07596612249637,
+      "roundness": 0.910346468815673
+    },
+    {
+      "row": 7775,
+      "Class": "SIRA",
+      "predicted": "DERMASON",
+      "Area": 39639.0,
+      "Compactness": 0.7774606015351665,
+      "MajorAxisLength": 288.9601899702077,
+      "roundness": 0.8732681798917528
+    },
+    {
+      "row": 7821,
+      "Class": "SIRA",
+      "predicted": "DERMASON",
+      "Area": 40124.0,
+      "Compactness": 0.8042789543038054,
+      "MajorAxisLength": 281.0285648750311,
+      "roundness": 0.9014871452769897
+    },
+    {
+      "row": 13390,
+      "Class": "DERMASON",
+      "predicted": "SIRA",
+      "Area": 39621.0,
+      "Compactness": 0.8117154944751649,
+      "MajorAxisLength": 276.7030457026375,
+      "roundness": 0.9106726790433178
+    }
+  ]
+}
