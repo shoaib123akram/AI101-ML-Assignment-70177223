@@ -1,0 +1,482 @@
+feature,coefficient
+standardized_log_price,0.9138354206021104
+missing_price,0.2625126549978603
+country_Argentina,0.21395676643823103
+country_Australia,1.0122246500174248
+country_Austria,0.26908465633604595
+country_Bulgaria,-0.05964012934850353
+country_Canada,0.06043889346955229
+country_Chile,0.5333681666330775
+country_Croatia,-0.9936485688430237
+country_England,-0.3193376106970978
+country_France,0.23837718785260376
+country_Georgia,-1.1793466597749165
+country_Germany,0.27301499386263334
+country_Greece,1.2000555068377923
+country_Hungary,0.27982091753786736
+country_Israel,-0.3966473029209206
+country_Italy,0.4778068706696283
+country_Mexico,-0.5279342813819623
+country_Moldova,-0.4772121398113333
+country_New Zealand,1.2150581625936663
+country_Portugal,0.301084270576895
+country_Romania,-0.26938684981133987
+country_Slovenia,-0.3519007261223743
+country_South Africa,0.8103662956965932
+country_Spain,1.140492276424692
+country_Turkey,-1.2910249639557112
+country_US,-1.1985018741784461
+country_Unknown,-0.11135357992240381
+country_Uruguay,-0.27950174672678585
+country_infrequent_sklearn,-0.5697131813092301
+province_Aconcagua Valley,0.07868563070531683
+province_Alentejano,-0.4034399576794668
+province_Alentejo,-0.3534899535605045
+province_Alsace,-0.35424107498322316
+province_America,0.8548016324661798
+province_Andalucia,0.8303300100993142
+province_Australia Other,-0.6394552076829921
+province_Baden,-0.12250940918226876
+province_Bairrada,0.13467802297472092
+province_Beaujolais,-0.6676347574969754
+province_Bordeaux,-0.12381955175584182
+province_British Columbia,0.4270702871787336
+province_Burgenland,0.15397002395262208
+province_Burgundy,-0.2272333658262469
+province_Cachapoal Valley,-0.09277723153247083
+province_California,1.841442357871605
+province_Carnuntum,-0.31202507686926195
+province_Casablanca Valley,-0.11276364238231192
+province_Catalonia,-0.37939411283921903
+province_Central Italy,0.12117711205422568
+province_Central Otago,-0.27690097241419515
+province_Central Spain,-0.8392708490688209
+province_Central Valley,-0.3526080708988803
+province_Champagne,0.3912792106340139
+province_Coastal Region,-0.13491645719710374
+province_Colchagua Valley,0.10206276353694606
+province_Colorado,-0.0745439301521017
+province_Curicó Valley,-0.22444775562815364
+province_Douro,-0.1962632805239478
+province_Dão,0.11305627067589924
+province_England,-0.3193376106970978
+province_France Other,-0.2598462882773146
+province_Galicia,-0.3553911857811959
+province_Galilee,0.1424572825660833
+province_Hawke's Bay,-0.15477741473566972
+province_Idaho,1.1081744910154825
+province_Italy Other,0.3051119080724539
+province_Judean Hills,-0.3036635965035491
+province_Kakheti,0.09457727482895426
+province_Kamptal,0.3589859142861011
+province_Kremstal,0.1728829084509185
+province_Languedoc-Roussillon,0.10097864650295622
+province_Levante,-0.6731106638034837
+province_Leyda Valley,0.182135722543828
+province_Limarí Valley,-0.2655053324687265
+province_Lisboa,-0.23181218758550262
+province_Loire Valley,-0.11350649251445562
+province_Lombardy,0.2801485295311323
+province_Maipo Valley,-0.09528099327896189
+province_Marlborough,-0.16745087993215985
+province_Martinborough,-0.4512012701873633
+province_Maule Valley,-0.2398374241149512
+province_Mendoza Province,0.1768831445382832
+province_Michigan,-0.3749053323266713
+province_Mosel,0.26704185775592953
+province_Mosel-Saar-Ruwer,0.4963175509678585
+province_Nahe,-0.10385975099803448
+province_New South Wales,-0.25062078838405977
+province_New York,0.4671946695026439
+province_Niederösterreich,-0.2449465975776195
+province_Northeastern Italy,0.29733981226013356
+province_Northern Spain,-0.6335674970923446
+province_Ontario,-0.3666313937092608
+province_Oregon,1.3769151411387426
+province_Other,0.03707362190193096
+province_Paarl,-0.26050343195252285
+province_Península de Setúbal,-0.8710117095261962
+province_Pfalz,0.3886042437035767
+province_Piedmont,0.336276729651893
+province_Port,0.46905207953197037
+province_Provence,0.6642849653499292
+province_Rapel Valley,-0.17618270694288996
+province_Rheingau,0.30541456298623054
+province_Rheinhessen,0.10331351009502886
+province_Rhône Valley,0.8637662979019313
+province_Robertson,-0.0453079160721738
+province_San Antonio,0.05714159620269402
+province_Sicily & Sardinia,0.5929271319030638
+province_South Australia,0.10786052251046044
+province_Southern Italy,0.09637938987318533
+province_Southwest France,-0.03565040172582249
+province_Spain Other,-0.8643860910513494
+province_Stellenbosch,-0.16346713056354908
+province_Swartland,-0.17027632993751413
+province_Südsteiermark,-0.2171458979585125
+province_Tejo,-0.5519145803200641
+province_Texas,-0.1960620977232319
+province_Thermenregion,0.14172309071867256
+province_Thracian Valley,-0.01115986032032192
+province_Tuscany,0.6283095790721436
+province_Unknown,-0.11135357992240381
+province_Valle de Guadalupe,-0.15668259984358351
+province_Veneto,0.20424385710164222
+province_Victoria,-0.11456305097538748
+province_Vienna,-0.34245528813761406
+province_Vinho Verde,-0.27917068822688174
+province_Virginia,-0.03627742106655303
+province_Wachau,0.23409565099110816
+province_Wagram,0.0786106429056136
+province_Wagram-Donauland,-0.3048069668286516
+province_Washington,1.632618218778198
+province_Weinviertel,-0.250146149518868
+province_Western Australia,0.06437416636148671
+province_Western Cape,-0.1648103284737855
+province_Österreichischer Sekt,-0.8816509318092116
+province_infrequent_sklearn,-0.18379551697898075
+variety_Agiorgitiko,-0.20814791291065388
+variety_Aglianico,0.19176528631216014
+variety_Albariño,0.21258266887673222
+variety_Alicante Bouschet,0.02296458707431593
+variety_Alsace white blend,0.7979866636995218
+variety_Alvarinho,0.46359327231372616
+variety_Arinto,0.25585872872711873
+variety_Arneis,-0.3049131459070528
+variety_Austrian Red Blend,-0.7368471138272922
+variety_Austrian white blend,0.36251512734713903
+variety_Barbera,-0.3131519849767737
+variety_Blaufränkisch,-0.354012167090392
+variety_Bonarda,0.12001302644763917
+variety_Bordeaux-style Red Blend,-0.1103323867776713
+variety_Bordeaux-style White Blend,0.372151050099645
+variety_Cabernet Blend,-0.5191090121001927
+variety_Cabernet Franc,-0.11386165370495684
+variety_Cabernet Sauvignon,-0.32368737740701586
+variety_Cabernet Sauvignon-Merlot,-0.075059467415822
+variety_Cabernet Sauvignon-Syrah,-0.13325160744976944
+variety_Carignan,0.09125699350919456
+variety_Carmenère,-0.19958907366352904
+variety_Champagne Blend,-0.17965469147898488
+variety_Chardonnay,0.10274771036322865
+variety_Chenin Blanc,0.5121701061348796
+variety_Cortese,-0.6885088174778967
+"variety_Corvina, Rondinella, Molinara",-0.10693460882518471
+variety_Dolcetto,-0.12431113658293674
+variety_Falanghina,-0.32055527320908805
+variety_Fiano,-0.006579439293759848
+variety_Friulano,0.012054043529126326
+variety_Fumé Blanc,0.036236322077629494
+variety_G-S-M,-0.1025238495629568
+variety_Gamay,0.6198804684415387
+variety_Garganega,0.26265358088857316
+variety_Garnacha,-0.22099758954172039
+variety_Gewürztraminer,0.19420321393278492
+variety_Glera,0.2397472347963389
+variety_Godello,0.12644095505573436
+variety_Greco,0.02886515691103819
+variety_Grenache,-0.07683857712066039
+variety_Grenache Blanc,0.16605984712543323
+variety_Grenache-Syrah,-0.018110276731761403
+variety_Grillo,-0.24305322875976604
+variety_Gros and Petit Manseng,0.40683129816457986
+variety_Grüner Veltliner,0.5595467054923733
+variety_Lagrein,-0.45928009563641203
+variety_Malbec,-0.06579341164502003
+variety_Malbec-Cabernet Sauvignon,0.11099706191588853
+variety_Malbec-Merlot,-0.16611667015195875
+variety_Marsanne,-0.18591203539684228
+variety_Melon,0.6148629161284578
+variety_Mencía,0.21795635345404013
+variety_Meritage,-0.4853104287815195
+variety_Merlot,-0.3571557533151259
+variety_Monastrell,-0.05274941310157591
+variety_Montepulciano,-0.11630883663489719
+variety_Moscato,-0.0737114524566812
+variety_Mourvèdre,-0.1923949568370106
+variety_Muscat,0.47169051045490196
+variety_Nebbiolo,0.07864370507774217
+variety_Negroamaro,-0.015965734810574804
+variety_Nerello Mascalese,0.05903364524444363
+variety_Nero d'Avola,-0.24488318600235495
+variety_Petit Manseng,0.9339527874575588
+variety_Petit Verdot,-0.4293721642102546
+variety_Petite Sirah,-0.2777592690450671
+variety_Pinot Bianco,-0.0017272157078626195
+variety_Pinot Blanc,0.2065400844276583
+variety_Pinot Grigio,-0.11407979538070791
+variety_Pinot Gris,0.31660070347554914
+variety_Pinot Nero,-0.04194403952842425
+variety_Pinot Noir,0.040033338468191175
+variety_Pinotage,-0.5095037328183604
+variety_Port,0.11361785756470337
+variety_Portuguese Red,0.2364913876845859
+variety_Portuguese Sparkling,-0.28168025572664157
+variety_Portuguese White,0.005215643302846399
+variety_Primitivo,-0.24827898376546945
+variety_Prosecco,-0.10762251488054934
+variety_Provence red blend,-0.176365342535193
+variety_Red Blend,-0.20910041268224175
+variety_Rhône-style Red Blend,-0.0668865518685157
+variety_Rhône-style White Blend,-0.29521879378703436
+variety_Ribolla Gialla,-0.3411232354349068
+variety_Riesling,0.5393724199393855
+variety_Rosado,0.2660545857199701
+variety_Rosato,-0.45671613679542933
+variety_Rosé,-0.09123976996317809
+variety_Roussanne,-0.002320735611457344
+variety_Sagrantino,0.04298027424911583
+variety_Sangiovese,-0.47757017351165876
+variety_Sangiovese Grosso,0.3611197626870558
+variety_Sauvignon,0.03798384371311241
+variety_Sauvignon Blanc,0.3115495900540681
+variety_Sauvignon Blanc-Semillon,0.14735574451760058
+variety_Semillon-Sauvignon Blanc,0.4230282215951465
+variety_Sherry,0.2120422480726702
+variety_Shiraz,0.15951865609810997
+variety_Sparkling Blend,0.19559790860644682
+variety_Spätburgunder,-0.17786349135371204
+variety_St. Laurent,-0.3809436298158897
+variety_Sylvaner,0.09893147514751442
+variety_Syrah,-0.06550834554676331
+variety_Syrah-Grenache,0.2860082370299954
+variety_Sémillon,-0.08132289864744065
+variety_Tannat,0.2906217594259178
+variety_Tempranillo,-0.12259653673905682
+variety_Tempranillo Blend,0.05944531745948559
+variety_Tinta de Toro,0.10646994431497232
+variety_Tinto Fino,0.2780137652246984
+variety_Torrontés,0.14000207791435812
+variety_Touriga Nacional,-0.1630782521246371
+variety_Turbiana,0.4912164564793379
+variety_Verdejo,0.21251387748652736
+variety_Verdelho,-0.13722314384211
+variety_Verdicchio,0.0903706713006272
+variety_Vermentino,-0.10161493755485879
+variety_Vernaccia,-0.469928712852438
+variety_Viognier,-0.1100982935222707
+variety_Viura,0.1077939309636395
+variety_White Blend,-0.0753375394380828
+variety_Zinfandel,-0.122193316737662
+variety_Zweigelt,-0.39414564104244304
+variety_infrequent_sklearn,0.00422541915817427
+winery_14 Hands,0.23023575268223134
+winery_Abacela,-0.35069396400497255
+winery_Abbazia di Novacella,0.11919563029957278
+winery_Adelaida,-0.4290379204599113
+winery_Adelsheim,0.05196587166890769
+winery_Airfield Estates,-0.30660273462542276
+winery_Albert Bichot,0.7220334637650871
+winery_Aveleda,0.4141744764713549
+winery_Babcock,0.16613368610037174
+winery_Bacalhôa Wines of Portugal,0.1353752552386393
+winery_Balletto,0.17713250722507748
+winery_Barton & Guestier,-1.1328542031599138
+winery_Bernardus,-0.5201003690504536
+winery_Bonterra,0.499247143423944
+winery_Bouchard Père & Fils,0.5623359279103654
+winery_Brander,0.21239642765893824
+winery_Brian Carter Cellars,-0.01319963103323713
+winery_Bründlmayer,0.09967648007446576
+winery_Buena Vista,0.025845345437214416
+winery_Calera,0.3072116519963674
+winery_Caliterra,-0.637131070218723
+winery_Cameron Hughes,0.053394866904237615
+winery_Canoe Ridge,-0.5102346048923146
+winery_Carpineto,0.0541276178241298
+winery_Casa Santos Lima,-0.8336391620129306
+winery_Casca Wines,-0.39275951139528054
+winery_Castle Rock,-0.5262681922991941
+winery_Cayuse,1.3464454646690305
+winery_Chanson Père et Fils,-0.05306228735556659
+winery_Chateau Ste. Michelle,-0.03799275122896927
+winery_Chehalem,-0.18631232718241184
+winery_Clos La Chance,-0.8310893372520604
+winery_Columbia Crest,-0.06520909908157123
+winery_Companhia das Quintas,-0.20011247525996478
+winery_Concannon,-0.5207748094857857
+winery_Concha y Toro,-0.03738800639383622
+winery_Cono Sur,-0.3524380524891131
+winery_D'Arenberg,-0.3154191839879932
+winery_DFJ Vinhos,-0.09949954581359677
+winery_Damiani,0.09122098715067213
+winery_De Loach,0.5770006308546244
+winery_Domaine Faiveley,-0.41809507596933965
+winery_Domaine Serene,0.028115940557469028
+winery_Domaine Zind-Humbrecht,0.09715681834350891
+winery_Domaines Devillard,-0.6156705693684109
+winery_Dopff & Irion,-0.6665990905711917
+winery_Dr. Konstantin Frank,0.4403198171420607
+winery_Dr. Loosen,-0.01885495525061429
+winery_Dr. Pauly Bergweiler,-0.1391395836664881
+winery_Dry Creek Vineyard,0.4047305634674751
+winery_Duckhorn,0.11424423903693691
+winery_Dunham,0.19637145893939634
+winery_Dusted Valley,-0.05425197845894814
+winery_Dutton-Goldfield,0.9927023292253226
+winery_Dão Sul,-0.7404500634078659
+winery_Easton,0.5843913475268202
+winery_Echeverria,0.36746841611428654
+winery_Efeste,0.5229277451478361
+winery_Erath,-0.41412294015028167
+winery_Errazuriz,-0.199224993970107
+winery_Fenestra,-0.4230138306274555
+winery_Ferrari-Carano,-0.04017504083948057
+winery_Fess Parker,-0.0713964042288293
+winery_Feudi di San Gregorio,0.3552024103683767
+winery_Fournier Père et Fils,-0.39778217084202877
+winery_Foxen,0.8189156819709588
+winery_Frank Family,-0.138679811288239
+winery_François Lurton,-0.5247297074484875
+winery_Gary Farrell,0.6773553053184286
+winery_Georges Duboeuf,-0.4928604926167826
+winery_Georges Vigouroux,-0.7890889221085957
+winery_Glenora,-0.07952639228254409
+winery_Gloria Ferrer,0.7822331323993906
+winery_Gorman,0.658288451308154
+winery_Henri Bourgeois,0.46771083806993735
+winery_Henri de Villamont,0.4058701071250159
+winery_Herdade do Esporão,0.03732802392442784
+winery_Heron Hill,-0.35471530891932146
+winery_Hirsch,-0.4123197108918729
+winery_Hogue,-0.2260952304419341
+winery_Iron Horse,0.7781031196292241
+winery_J Vineyards & Winery,0.04723572960117495
+winery_J. Lohr,0.14216385820849228
+winery_J. Portugal Ramos,-0.24055066724584548
+winery_Januik,0.5698572653749332
+winery_Jean-Baptiste Adam,-0.24530647752609905
+winery_Jean-Luc and Paul Aegerter,-1.0816438592748099
+winery_Joseph Drouhin,0.13490238631389856
+winery_José Maria da Fonseca,0.12551213199953512
+winery_K Vintners,1.2691545012590075
+winery_Kendall-Jackson,0.39970397049317735
+winery_Kenwood,-0.10471869207003325
+winery_Keuka Spring,-0.06891468753684388
+winery_King Estate,0.09831355808191988
+winery_Kirkland Signature,0.07845068856113131
+winery_Kokomo,0.2354723189947209
+winery_Kuentz-Bas,-0.498400516657636
+winery_Kunde,-0.09706389733011389
+winery_L'Ecole No. 41,0.1944399763077289
+winery_L. Tramier & Fils,-0.6909099990985259
+winery_La Chablisienne,0.395483582313451
+winery_Laetitia,0.5838177766916443
+winery_Lamoreaux Landing,0.19740292376103702
+winery_Lapostolle,0.4370371561904804
+winery_Leonard Kreusch,-0.8001049937541497
+winery_Lionel Osmin & Cie,0.031065588406507607
+winery_Loimer,-0.02021236200607958
+winery_Longoria,0.21763418954133718
+winery_Loring Wine Company,-0.021718409038224713
+winery_Louis Jadot,0.7300559772795093
+winery_Louis Latour,-0.4460024214802965
+winery_Luigi Bosca,-0.27464679779082557
+winery_Lynmar,1.1027373835270178
+winery_MacPhail,0.07550004745710792
+winery_Manuel Olivier,-1.2526861395803952
+winery_Marchesi di Barolo,-0.8822644648476933
+winery_Marimar Estate,0.608166040513783
+winery_Martin Ray,0.22499141422304825
+winery_Maryhill,-0.8328204453840501
+winery_Mastroberardino,-0.06507446089660951
+winery_Maximin Grünhäuser,-0.2805111365909012
+winery_McManis,0.00592421098549386
+winery_Mercer,-0.30616915033543857
+winery_Merry Edwards,1.0115289154575307
+winery_Milbrandt,-0.09775008682947423
+winery_Montes,-0.03074059893014751
+winery_Morandé,-0.254087833193139
+winery_Morgan,-0.007613652719554853
+winery_Murphy-Goode,-0.2797561825071449
+winery_Naggiar,-0.7954694641137289
+winery_Navarro,0.7748346864087446
+winery_Novelty Hill,0.4503366085700845
+winery_Novy,0.5755837275576011
+winery_O. Fournier,-0.0843902140803692
+winery_Olivier Leflaive,-0.30515145141910754
+winery_Pali,0.14777375325991826
+winery_Patz & Hall,0.2509460406061047
+winery_Peju,-0.3032166616400132
+winery_Ponzi,0.46298244821001644
+winery_Poças,-0.2797371477618986
+winery_Pride Mountain,0.07232734101032336
+winery_Quinta da Alorna,0.11295523141846106
+winery_Quinta da Lagoalva de Cima,0.15891356115056327
+winery_Quinta do Casal Branco,-0.031148333797539524
+winery_Raymond,-0.17099593952089917
+winery_Recanati,-0.09589817527420302
+winery_Renwood,-0.1811738091994003
+winery_Rex Hill,-0.0024478202757221134
+winery_Robert Mondavi,-0.033319719445964534
+winery_Robert Weil,-0.33052437836735604
+winery_Rock Wall,-0.24951053226950526
+winery_Rodney Strong,-0.20118751476117241
+winery_Salentein,-0.23558732217372483
+winery_Salomon-Undhof,-0.054848305005058925
+winery_San Pedro,-0.025269363833300043
+winery_Santa Alicia,-0.1921837795981078
+winery_Santa Carolina,-0.019729332650368685
+winery_Santa Ema,-0.42149097507456906
+winery_Santa Rita,-0.07305557218845556
+winery_Schramsberg,0.44242901213058355
+winery_Schug,-0.39257977885794665
+winery_Sebastiani,-0.26628158624632053
+winery_Seven Hills,0.23961419407464035
+winery_Sheldrake Point,0.11227731665881314
+winery_Siduri,0.2809147866852915
+winery_Simonnet-Febvre,-0.012803438211459572
+winery_Sineann,0.42081827820251644
+winery_Sojourn,0.3834593258050821
+winery_Sokol Blosser,0.020684366162684417
+winery_Sparkman,-0.06556858357807435
+winery_St. Francis,-0.093461719421992
+winery_Steininger,-0.38851744739405786
+winery_Stephen Ross,-0.06073594613204834
+winery_Syncline,0.24410688976943076
+winery_Talley,0.5513648567001329
+winery_Tamarack Cellars,0.5003622465866829
+winery_Tasca d'Almerita,-0.007647430859157311
+winery_Terre Rouge,0.5220487264042564
+winery_Testarossa,0.06099245669771782
+winery_Thomas Fogarty,0.5210459095058243
+winery_Three Rivers,-0.47484544598286677
+winery_Tolosa,-0.16338082477345706
+winery_Tommasi,-0.2930300268676947
+winery_Torii Mor,-0.9891891605848716
+winery_Trapiche,-0.34537462704146776
+winery_Trisaetum,1.1841548370741009
+winery_Undurraga,-0.07314133923631251
+winery_V. Sattui,-0.2748288747317278
+winery_Valentin Bianchi,-0.30720224885475766
+winery_Viña Bisquertt,-0.17057496924891113
+winery_Viña Cobos,0.19973338270198507
+winery_Walla Walla Vintners,0.1811205103119896
+winery_Waterbrook,-0.26516940997406035
+winery_Wellington,-0.1743817211888151
+winery_Willamette Valley Vineyards,-0.21805483405474912
+winery_Williams Selyem,1.3158962971522883
+winery_Wines & Winemakers,-0.03189386045929605
+winery_Winzer Krems,-0.2864480112595926
+winery_Yalumba,0.19650475767734307
+winery_Zaca Mesa,0.19166188317094562
+winery_infrequent_sklearn,-0.1772534138145207
+taster_name_Alexander Peartree,-0.15188608934383033
+taster_name_Anna Lee C. Iijima,-0.2970211750561512
+taster_name_Anne Krebiehl MW,1.4165362141899003
+taster_name_Carrie Dykes,-0.5158626632866065
+taster_name_Jeff Jenssen,1.7735031503998595
+taster_name_Jim Gordon,0.2735882736253146
+taster_name_Joe Czerwinski,-0.3824500349162918
+taster_name_Kerin O’Keefe,-0.7920971052407637
+taster_name_Lauren Buzzeo,-1.1707685407727553
+taster_name_Matt Kettmann,0.4708336890281614
+taster_name_Michael Schachner,-0.2863031735339787
+taster_name_Mike DeSimone,1.4366127811164482
+taster_name_Paul Gregutt,0.7172129982709786
+taster_name_Roger Voss,0.24093909027292937
+taster_name_Sean P. Sullivan,0.7433085642349254
+taster_name_Susan Kostrzewa,-1.7308815801423951
+taster_name_Unknown,-0.7822588010897992
+taster_name_Virginie Boone,-0.4135033803326487
+taster_name_infrequent_sklearn,-0.5495022172752536

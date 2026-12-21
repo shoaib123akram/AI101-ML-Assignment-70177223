@@ -1,0 +1,6 @@
+step,before,after,removed
+Remove index column,129971,129971,0
+Exact review duplicates,129971,119988,9983
+Missing points,119988,119988,0
+Empty normalized notes,119988,119988,0
+Repeated normalized notes,119988,119941,47

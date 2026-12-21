@@ -1,0 +1,113 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=13mm,columnsep=5mm]{geometry}
+\usepackage{mathptmx,graphicx,booktabs,hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\twocolumn[{\centering
+\normalfont\small THE UNIVERSITY OF LAHORE  |  DEPARTMENT OF INTELLIGENT SYSTEMS  |  AI-101 INTRODUCTION TO ARTIFICIAL INTELLIGENCE\par
+\Large\bfseries Task B2: Predicting Wine Critic Scores from Tasting Notes and Metadata\par
+\normalfont\small Shoaib Akram   |   Roll No. 70177223   |   Section C   |   Fall 2026   |   Instructor Dr. Muhammad Awais\par
+\small\url{https://github.com/shoaib123akram/AI101-ML-Assignment-70177223/tree/main/B2_Wine_Review_Scores}\par}]
+{\bfseries 1. Introduction\par}
+{A critic describes a wine and assigns a score. How much of that score can we recover from the language after accounting for price and origin? Across three regressors, Ridge led validation. Adding the note reduced its test mean absolute error by 36.4\%.\par}
+{\bfseries 2. Problem Statement\par}
+{Given one published tasting note and its metadata, estimate the critic's points. Mean absolute error (MAE) measures the average miss in points. Root mean squared error (RMSE) emphasizes large misses. R$^2$ measures the fraction of test score variance explained by predictions.\par}
+{\bfseries 3. Dataset Used\par}
+{Wine Reviews [1] contains reviews collected from Wine Enthusiast. We used winemag-data-130k-v2.csv under the Kaggle listing's CC BY-NC-SA 4.0 licence. Dropping the exported index left 13 fields. We removed 9,983 identical rows and 47 further repeated descriptions after normalizing Unicode, case, punctuation and whitespace. We kept the first occurrence. No notes or scores were missing.\par}
+{\bfseries 4. Dataset Statistics\par}
+{\footnotesize\itshape Table 1. Review counts and cleaned score summary.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{ll}\toprule
+Measure & Value\\
+Source rows & 129,971\\
+Distinct notes & 119,941\\
+Score range & 80 to 100\\
+Mean and standard deviation & 88.44 and 3.09\\
+Missing prices & 8,388\\
+Words, mean / median & 41.6 / 41\\
+Train / validation / test & 95952 / 11994 / 11995\\
+\bottomrule\end{tabular}}\par
+\includegraphics[width=\columnwidth]{../../figures/points_distribution.png}
+{\footnotesize\itshape Figure 1. Most scores lie near the middle of the observed range.\par}
+{Only 2,391 cleaned reviews scored 95 or above. On priced training wines, the Pearson correlation between points and log price was 0.618. The most reviewed country was US and the leading variety was Pinot Noir.\par}
+{\bfseries 5. Methodology\par}
+{\itshape\bfseries 5.1 Learning Setting\par}
+{Ridge shrinks coefficients, stochastic gradient descent (SGD) updates a linear model per example and LightGBM learns nonlinear interactions [2, 3]. All use training-mean centering.\par}
+{Missing prices received the training median of USD 25 and a separate flag. We standardized natural log price. Country, province, variety, winery and taster used one-hot indicators. Missing labels became Unknown. We grouped infrequent categories, requiring 40 observations and retaining up to 200 frequent levels per field plus Other.\par}
+{Training notes supplied 10,000 TF-IDF features alongside 481 metadata columns. Unigrams and bigrams required eight training reviews. Letter-only tokens exclude numeric scores. Log term frequency limits repetition and L2 normalization controls for note length.\par}
+{\itshape\bfseries 5.2 Data Split Approach\par}
+{After deduplication we split 80/10/10 with seed 42. Only training rows fitted preprocessing. Validation MAE selected the model family and settings. We repeated its grid for each feature subset before evaluating the fixed models on the same test reviews.\par}
+{\itshape\bfseries 5.3 Parameter Settings\par}
+{\footnotesize\itshape Table 2. Validation candidates and chosen settings.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lll}\toprule
+Model & Candidates & Selected\\
+Mean & Training mean & 88.43\\
+Ridge & Penalty 0.1, 1, 10 & 1\\
+SGD & Penalty 1e-5, 1e-4 & 1e-05\\
+ & Initial rate 0.01, 0.03 & 0.03\\
+LightGBM & Trees 90/160, rate 0.1/0.07 & 160/0.07\\
+ & Depth 6/8, leaves 31/47 & 8/47\\
+ & L1 0.1/0.2, L2 1/2 & 0.2/2\\
+\bottomrule\end{tabular}}\par
+{SGD crossed both parameters. LightGBM paired the first values in each row and then the second values. Trees sampled 35\% of columns.\par}
+{\bfseries 6. Results and Analysis\par}
+{\itshape\bfseries 6.1 Results\par}
+{\footnotesize\itshape Table 3. Validation MAE and final test metrics.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllll}\toprule
+Model & Val. MAE & MAE & RMSE & R$^2$\\
+Mean & 2.5313 & 2.5247 & 3.0863 & -0.000005\\
+Ridge & 1.1749 & 1.1608 & 1.4739 & 0.7719\\
+SGD & 1.2891 & 1.2865 & 1.6403 & 0.7175\\
+LightGBM & 1.3419 & 1.3493 & 1.7168 & 0.6906\\
+\bottomrule\end{tabular}}\par
+{\footnotesize\itshape Table 4. Test ablation with independent validation tuning.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{llll}\toprule
+Inputs & MAE & RMSE & R$^2$\\
+Metadata & 1.8252 & 2.2983 & 0.4455\\
+Text & 1.3199 & 1.6755 & 0.7053\\
+Combined & 1.1608 & 1.4739 & 0.7719\\
+\bottomrule\end{tabular}}\par
+{\itshape\bfseries 6.2 Analysis\par}
+{How much does the note add? Metadata alone gave 1.8252 MAE. Adding text reduced this by 0.6644 points (36.40\%). The comparison holds origin, price, producer, grape and reviewer inputs fixed. Text alone had MAE 1.3199.\par}
+\includegraphics[width=\columnwidth]{../../figures/residual_plot.png}
+{\footnotesize\itshape Figure 2. Residuals are observed minus predicted scores. Points above zero indicate underprediction.\par}
+{\footnotesize\itshape Table 5. Error by observed score with mean predictions.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllll}\toprule
+Band & Count & Actual & Predicted & MAE\\
+80-84 & 1181 & 83.13 & 84.25 & 1.4227\\
+85-89 & 6247 & 87.12 & 87.41 & 1.0358\\
+90-94 & 4312 & 91.38 & 90.71 & 1.2293\\
+95-100 & 255 & 95.64 & 94.09 & 1.8535\\
+\bottomrule\end{tabular}}\par
+{Why do extremes suffer? Mean residual was 0.017 points overall, masking opposite biases. For 297 reviews scoring 80-82, predictions averaged 82.80 against 81.44. For 95 and above they averaged 94.09 against 95.64.\par}
+{The middle of the scale supplies many more examples. When similar descriptions receive different scores, squared loss rewards predictions near their conditional mean. Regularization also shrinks unusual estimates. Together these effects pull predictions inward.\par}
+{Large misses. Source row 93782 (Riesling) scored 94 but the model predicted 87.86. Row 15851 (Syrah) scored 96 versus 89.87 predicted. Both illustrate the limits of a single point estimate.\par}
+{The overall MAE weights each review equally. The 6,247 reviews scoring 85-89 have far more influence on this average than the 255 in the highest band. For a shortlist of exceptional wines, the high-band error is more informative than the global score.\par}
+{\footnotesize\itshape Table 6. Combined Ridge coefficients on TF-IDF features.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{llll}\toprule
+Higher & Weight & Lower & Weight\\
+barrel sample & 8.8896 & lacks & -5.7514\\
+gorgeous & 7.7845 & odd & -5.4718\\
+superb & 7.4831 & sour & -4.4379\\
+beautiful & 7.4424 & strange & -4.1693\\
+stunning & 6.9852 & puckering & -4.0307\\
+\bottomrule\end{tabular}}\par
+{Which words matter? Positive coefficients raise the fitted score when other features are fixed. Negative terms lower it. These weights apply to normalized TF-IDF values, so seeing a word once does not change the score by its full coefficient.\par}
+{Price and origin. A one-standard-deviation rise in log price corresponded to +0.914 points in Ridge. Country indicators ranged from -1.291 for Turkey to +1.215 for New Zealand. These offsets capture associations with the wines reviewed and may reflect correlated regional and producer effects.\par}
+{\footnotesize\itshape Table 7. Selected Ridge offsets for known metadata values.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lll}\toprule
+Field & Level & Coefficient\\
+Province & California & 1.8414\\
+Province & Österreichischer Sekt & -0.8817\\
+Variety & Petit Manseng & 0.9340\\
+Variety & Austrian Red Blend & -0.7368\\
+\bottomrule\end{tabular}}\par
+{Without deduplication, copies could fall on opposite sides of a random split. A model could then recognize the same tasting phrases and metadata, making error look artificially small. The 10,030 removed rows show the scope for overlap. We did not run a contaminated split, so the size of any bias is unknown.\par}
+{\bfseries 7. Conclusion\par}
+{Ridge achieved 1.1608 test MAE. Tasting notes added information beyond metadata, but extreme scores remained difficult. A future split by winery or vintage would test transfer to unfamiliar producers or harvests.\par}
+{\bfseries 8. AI Use Disclosure\par}
+{OpenAI Codex (GPT-6) generated every notebook cell and report section, ran the local experiments and drafted the interpretation. Automated checks compared notebook tables, saved metrics and the PDF. Student reproduction, independent analysis and acceptance of responsibility remain pending.\par}
+{\bfseries 9. References\par}
+{[1] Wine Enthusiast. Wine Reviews, distributed by zynicide on Kaggle. CC BY-NC-SA 4.0. kaggle.com/datasets/zynicide/wine-reviews\par}
+{[2] F. Pedregosa et al. Scikit-learn: Machine Learning in Python. JMLR 12, 2825-2830, 2011.\par}
+{[3] G. Ke et al. LightGBM: A Highly Efficient Gradient Boosting Decision Tree. NeurIPS, 2017.\par}
+\end{document}
