@@ -1,0 +1,11 @@
+# Task A1 packages (merge into the repository-level requirements.txt)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel
+nbformat
+nbclient
