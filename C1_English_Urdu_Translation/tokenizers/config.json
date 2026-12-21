@@ -1,0 +1,1 @@
+{"type": "BPE", "vocab_per_language": 4000, "pad": 0, "unk": 1, "bos": 2, "eos": 3, "character_coverage": 0.9995, "normalization": "NFC and whitespace, then SentencePiece defaults"}

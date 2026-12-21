@@ -1,0 +1,2 @@
+﻿hidden,embedding,layers,batch,lr,dropout,teacher_forcing,clip,epochs,patience,optimizer,seed
+64,64,1,96,0.003,0.2,1.0,1.0,5,2,Adam,42

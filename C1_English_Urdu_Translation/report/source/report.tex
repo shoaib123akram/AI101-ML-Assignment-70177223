@@ -1,0 +1,93 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=13mm,columnsep=5mm]{geometry}
+\usepackage{mathptmx,graphicx,booktabs,hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\twocolumn[{\centering
+\normalfont\small THE UNIVERSITY OF LAHORE  |  DEPARTMENT OF INTELLIGENT SYSTEMS  |  AI-101 INTRODUCTION TO ARTIFICIAL INTELLIGENCE\par
+\Large\bfseries Task C1: English-to-Urdu Neural Machine Translation\par
+\normalfont\small Shoaib Akram   |   Roll No. 70177223   |   Section C   |   Fall 2026   |   Instructor Dr. Muhammad Awais\par
+\small\url{https://github.com/shoaib123akram/AI101-ML-Assignment-70177223/tree/main/C1_English_Urdu_Translation}\par}]
+{\bfseries 1. Introduction\par}
+{Translating English into Urdu requires both choosing words and moving the verb. We compared a recurrent model trained on 50,000 pairs with frozen MarianMT [2]. Marian led the stronger custom decoder by 24.52 BLEU points.\par}
+{\bfseries 2. Problem Statement\par}
+{Generate an Urdu sentence given an English source. We measure corpus sacreBLEU (13a, mixed case, exponential smoothing) and chrF (character orders 1-6, beta 2) against a single reference [3]. Partial character matches can credit inflected forms.\par}
+{\bfseries 3. Dataset Used\par}
+{OPUS-100 en-ur [1] combines several parallel corpora, including subtitles. Its dataset card lists the licence as unknown. After NFC and whitespace normalization, we removed 0 empty pairs, 29,505 duplicates, 4,718 pairs above a 3:1 length ratio, 287,124 with either side over 30 words and 1,434 without an Arabic-script target letter. No exact held-out pairs remained in training.\par}
+{\bfseries 4. Dataset Statistics\par}
+{\footnotesize\itshape Table 1. Training lengths and vocabulary, test unknown rates.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lll}\toprule
+Measure & English & Urdu\\
+Mean words & 13.84 & 15.98\\
+Median words & 13 & 15\\
+Range in words & 1 to 30 & 1 to 30\\
+Word types & 35212 & 19504\\
+Test UNK (\%) & 0.36 & 1.21\\
+\bottomrule\end{tabular}}\par
+\includegraphics[width=\columnwidth]{../../figures/urdu_sentence_lengths.png}
+{\footnotesize\itshape Figure 1. Urdu training lengths before subword segmentation.\par}
+{Of 753,913 training pairs, 431,132 passed. Reservoir sampling selected 50,000 with seed 42. The UNK rate counts unknown IDs among test pieces before adding special tokens. Script alone cannot verify language or meaning.\par}
+{The longer side averaged 1.32 times the shorter side in words. Filtering reduced severe mismatches but also excluded long examples that occur in the test set.\par}
+{\bfseries 5. Methodology\par}
+{\itshape\bfseries 5.1 Learning Setting\par}
+{Each language has a training-only vocabulary of 4,000 BPE pieces to share subwords across rare forms. An English GRU initializes an Urdu GRU with its last unpadded state. Luong attention [4] scores encoder states by dot product, masks padding and combines context with each decoder state.\par}
+{\itshape\bfseries 5.2 Data Split Approach\par}
+{We used all 2,000 validation pairs for checkpoint selection and all 2,000 official test rows for every system. We preserved 129 duplicate test rows. Full teacher forcing used token cross-entropy excluding padding. Frozen MarianMT used its own tokenizer and greedy decoding.\par}
+{\itshape\bfseries 5.3 Parameter Settings\par}
+{\footnotesize\itshape Table 2. Custom model and local run.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{ll}\toprule
+Setting & Value\\
+Embedding / hidden / layers & 64 / 64 / 1\\
+Trainable parameters & 830,176\\
+Optimizer / rate / batch & Adam / 0.003 / 96\\
+Dropout / clip / patience & 0.2 / 1.0 / 2\\
+Epochs / best epoch & 5 / 5\\
+Training incl. validation & 6.25 minutes\\
+\bottomrule\end{tabular}}\par
+{Local Windows training used an Intel i5-1035G1 CPU (4 threads, 15.77 GiB RAM, Python 3.14.3). The installed PyTorch CPU build used full precision. The 2 GiB MX230 was idle.\par}
+{Greedy picks the highest probability. Beam search keeps four paths by cumulative log probability. EOS freezes a path. Final scores divide log probability by ((5 + length)/6) raised to 0.7. Custom generation stops at 64 pieces, Marian at 96.\par}
+{\bfseries 6. Results and Analysis\par}
+{\itshape\bfseries 6.1 Results\par}
+{\footnotesize\itshape Table 3. Corpus quality and elapsed test inference.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{llll}\toprule
+Decoder & BLEU & chrF & Seconds\\
+Greedy & 1.78 & 13.01 & 6.92\\
+Beam4 & 1.63 & 12.27 & 18.54\\
+Marian & 26.30 & 45.03 & 337.89\\
+\bottomrule\end{tabular}}\par
+{Training and validation losses at the selected epoch were 4.181 and 4.700. Timings exclude loading. Marian includes tokenization, while custom inputs were pre-encoded.\par}
+{Beam took 2.68 times as long as greedy. Its wider search favored likely sequences even when they omitted content.\par}
+\includegraphics[width=\columnwidth]{../../figures/training_validation_loss.png}
+{\footnotesize\itshape Figure 2. Cross-entropy per target piece across epochs.\par}
+{\footnotesize\itshape Table 4. Corpus BLEU by English whitespace length.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllll}\toprule
+Words & Pairs & Greedy & Beam 4 & Marian\\
+1-5 & 446 & 0.36 & 1.45 & 31.37\\
+6-10 & 457 & 1.35 & 1.38 & 23.12\\
+11-15 & 263 & 2.75 & 2.93 & 24.75\\
+16-20 & 206 & 2.00 & 2.14 & 22.68\\
+21-30 & 265 & 1.73 & 1.75 & 27.81\\
+31+ & 363 & 1.08 & 0.80 & 26.74\\
+\bottomrule\end{tabular}}\par
+{\itshape\bfseries 6.2 Analysis\par}
+{Model gap. Marian exceeded greedy by 24.52 BLEU and 32.02 chrF. Its pretrained Transformer has broader translation experience than this compact GRU. Both use OPUS sources, so overlap is possible. Exposure to specific test pairs remains unverified.\par}
+{Search and length. Beam lost 0.14 BLEU and 0.73 chrF overall. Both GRU decoders peaked at 11-15 words and declined beyond 30, outside their training range. Marian led in every band, with no steady decline.\par}
+\includegraphics[width=\columnwidth]{../../figures/attention_heatmap_1.png}
+{\footnotesize\itshape Figure 3. Greedy attention for the first example in Figure 4.\par}
+{The English object follows the verb in He created man. The Urdu output places the object before the final verb. Attention peaks on man for the object and its marker. The final verb also attends there, so peaks are imperfect word alignments.\par}
+{In the second heatmap, the first Urdu name attends most to the English verb rather than the source name. This illustrates why attention alone cannot validate a translation.\par}
+\includegraphics[width=\columnwidth]{../../figures/report_examples.png}
+{\footnotesize\itshape Figure 4. High and low overlap examples from the official test.\par}
+{Errors. Greedy repeated adjacent spans in 546 outputs, versus 189 with unknown markers and 106 containing Latin strings. Beam cut repetitions to 401 but produced 581 outputs under half the reference length, up from 327. Short answers may omit meaning. These overlapping flags cannot measure grammar or hallucination reliably.\par}
+{The second greedy example repeats punctuation and drops both clauses. In the Aad example in the notebook, greedy substitutes Pharaoh and beam substitutes Moses. Fluent verb placement can coexist with a false subject. Some references also mislead. The photo credit is paired with a description of a painting that Marian reproduces.\par}
+{Latin text may denote a legitimate name. Repetition counts also include punctuation. These diagnostics describe surface patterns, not mutually exclusive error classes.\par}
+{\bfseries 7. Conclusion\par}
+{Pretrained Marian gave the strongest overlap. Greedy was faster and more accurate overall than beam for this GRU. A bilingual review of names, agreement and long clauses would help separate translation failures from reference noise.\par}
+{\bfseries 8. AI Use Disclosure\par}
+{OpenAI Codex (GPT-6) generated every notebook cell, module and report section, executed the local experiments and drafted the analysis. Automated checks covered metrics and PDF output. Student reproduction and Urdu review remain pending.\par}
+{\bfseries 9. References\par}
+{[1] B. Zhang et al. Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation. ACL, 2020. Helsinki-NLP/opus-100, en-ur.\par}
+{[2] Helsinki-NLP. opus-mt-en-ur. Hugging Face model card, Apache-2.0.\par}
+{[3] M. Post. A Call for Clarity in Reporting BLEU Scores. WMT, 2018.\par}
+{[4] M. Luong et al. Effective Approaches to Attention-based Neural Machine Translation. EMNLP, 2015.\par}
+\end{document}

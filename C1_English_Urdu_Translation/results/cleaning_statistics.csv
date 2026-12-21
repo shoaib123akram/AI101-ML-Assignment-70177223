@@ -1,0 +1,9 @@
+﻿stage,before,after,removed
+Raw training,753913,753913,0
+Nonempty,753913,753913,0
+Unique pairs,753913,724408,29505
+Ratio <= 3,724408,719690,4718
+Max 30 words,719690,432566,287124
+Urdu script,432566,431132,1434
+Held-out pairs excluded,431132,431132,0
+Seed 42 sample,431132,50000,381132
