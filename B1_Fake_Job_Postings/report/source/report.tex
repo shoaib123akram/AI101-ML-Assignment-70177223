@@ -1,0 +1,102 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=13mm,columnsep=5mm]{geometry}
+\usepackage{mathptmx,graphicx,booktabs,hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\twocolumn[{\centering
+\normalfont\small THE UNIVERSITY OF LAHORE  |  DEPARTMENT OF INTELLIGENT SYSTEMS  |  AI-101 INTRODUCTION TO ARTIFICIAL INTELLIGENCE\par
+\Large\bfseries Task B1: Detecting Fraudulent Job Postings\par
+\normalfont\small Shoaib Akram   |   Roll No. 70177223   |   Section C   |   Fall 2026   |   Instructor Dr. Muhammad Awais\par
+\small\url{https://github.com/shoaib123akram/AI101-ML-Assignment-70177223/tree/main/B1_Fake_Job_Postings}\par}]
+{\bfseries 1. Introduction\par}
+{Job boards need to catch misleading offers while keeping legitimate vacancies visible. We compared three classifiers and tested whether wording adds information beyond form fields. The validation-selected SVM achieved 0.8285 fraud F1 on held-out ads.\par}
+{\bfseries 2. Problem Statement\par}
+{Each advertisement maps to fraud (1) or real (0). We rank ads for review. Precision measures the fraction of alerts that are correct. Recall measures the share of scams found. Fraud F1 balances both. We report PR-AUC as average precision (AP), weighting precision by each increase in recall.\par}
+{\bfseries 3. Dataset Used\par}
+{EMSCAD [1] records job-board advertisements with text, metadata and a fraud label. The Kaggle release lists CC0. Of 17 non-target columns, job\_id is an identifier and was excluded. After normalizing inputs, we removed 0 rows with conflicting labels and 329 redundant copies. We retained one record per distinct input.\par}
+{\bfseries 4. Dataset Statistics\par}
+{\footnotesize\itshape Table 1. Class balance and stratified partitions.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllll}\toprule
+Sample & Total & Real & Fraud & Rate\\
+Raw & 17880 & 17014 & 866 & 4.84\%\\
+Clean & 17551 & 16695 & 856 & 4.88\%\\
+Train & 12285 & 11686 & 599 & 4.88\%\\
+Validation & 2633 & 2504 & 129 & 4.90\%\\
+Test & 2633 & 2505 & 128 & 4.86\%\\
+\bottomrule\end{tabular}}\par
+\includegraphics[width=\columnwidth]{../../figures/fraud_rate_company_logo.png}
+{\footnotesize\itshape Figure 1. Training fraud rates by presence of a company logo.\par}
+{Fraud occurred in 17.86\% of ads missing a company profile versus 1.95\% with one. Fraudulent ads averaged 297 words versus 395 for genuine ads. Missing information can also reflect a short legitimate vacancy.\par}
+{Salary was missing from 83.96\% of raw postings and department from 64.58\%. Neither was required for inclusion.\par}
+{\bfseries 5. Methodology\par}
+{\itshape\bfseries 5.1 Learning Setting\par}
+{Logistic regression (LR) provides a probability baseline. A linear support vector machine (SVM) learns a margin in sparse text space. A random forest (RF) can capture interactions between form fields and phrases [2].\par}
+{Structured inputs include remote work, logo and screening flags, missingness, characters and word counts. We kept only presence for salary and department. Median imputation and standardization handled numeric inputs. Six categorical fields used an unknown marker and one-hot encoding, pooling levels with fewer than 25 training ads.\par}
+{We joined title, profile, description, requirements and benefits, replacing missing text with empty strings. We lowercased text and removed markup and contact patterns. TF-IDF used log term frequency, L2 normalization and unigrams and bigrams in at least three training ads. The final matrix had 20,000 terms and 211 structured columns.\par}
+{\itshape\bfseries 5.2 Data Split Approach\par}
+{With seed 42, we stratified 70/15/15 after cleaning. Each encoder, scaler and vocabulary learned from training only. We maximized validation F1 across settings and score cutoffs, breaking ties by AP. We repeated this search for each ablation before scoring test ads once.\par}
+{\itshape\bfseries 5.3 Parameter Settings\par}
+{\footnotesize\itshape Table 2. Training candidates and validation selections.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lll}\toprule
+Model & Candidates & Selected\\
+LR & C = 0.1, 1, 10 / both weights & 10 / bal.\\
+SVM & C = 0.1, 1, 10 / both weights & 1 / bal.\\
+RF & trees / depth = 60/30 or 100/all & 100/all\\
+ & split / leaf = 4/2 or 2/1 & 2/1\\
+ & none or balanced & none\\
+\bottomrule\end{tabular}}\par
+{Weight options were unweighted or inverse class frequency. RF paired the first tree setting with the first split setting and likewise for the second. SVM thresholds use signed margins. LR and RF use probabilities.\par}
+{\bfseries 6. Results and Analysis\par}
+{\itshape\bfseries 6.1 Results\par}
+{\footnotesize\itshape Table 3. Test metrics. ROC denotes area under the ROC curve.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllllll}\toprule
+Model & Acc. & Prec. & Recall & F1 & AP & ROC\\
+LR & 0.9818 & 0.8846 & 0.7188 & 0.7931 & 0.8775 & 0.9844\\
+SVM & 0.9844 & 0.8919 & 0.7734 & 0.8285 & 0.8887 & 0.9829\\
+RF & 0.9821 & 0.8584 & 0.7578 & 0.8050 & 0.8646 & 0.9655\\
+\bottomrule\end{tabular}}\par
+\includegraphics[width=\columnwidth]{../../figures/precision_recall_curve.png}
+{\footnotesize\itshape Figure 2. Held-out precision and recall across score cutoffs.\par}
+\includegraphics[width=\columnwidth]{../../figures/confusion_matrix.png}
+{\footnotesize\itshape Figure 3. Test counts at the frozen validation threshold.\par}
+{\itshape\bfseries 6.2 Analysis\par}
+{Why accuracy misleads. Predicting real for every ad correctly classifies 2,505 of 2,633 test cases (95.14\%) but misses all 128 scams. Fraud recall and F1 are both zero. The raw real share is 95.16\%.\par}
+{Threshold trade-off. The validation choice was 0.0552 for SVM (validation F1 0.9150, AP 0.9523). Moving from 0 to this cutoff changed test F1 from 0.8382 to 0.8285. Detected scams changed from 101 to 99 and false alarms from 12 to 12.\par}
+{Weighting. At fixed LR regularization and cutoff 0.5, balanced weights changed precision from 0.9348 to 0.8049, recall from 0.6719 to 0.7734 and F1 from 0.7818 to 0.7888.\par}
+{\footnotesize\itshape Table 4. LR fraud detection at matched regularization.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllll}\toprule
+Weights & Cutoff & Precision & Recall & F1\\
+Balanced & 0.5000 & 0.8049 & 0.7734 & 0.7888\\
+None & 0.5000 & 0.9348 & 0.6719 & 0.7818\\
+Balanced & 0.6905 & 0.8846 & 0.7188 & 0.7931\\
+None & 0.3142 & 0.8774 & 0.7266 & 0.7949\\
+\bottomrule\end{tabular}}\par
+{Balancing increased sensitivity at the default cutoff but sent more genuine listings to review. Tuning each cutoff separately narrows that comparison to the operating points chosen on validation.\par}
+{\footnotesize\itshape Table 5. Feature ablation with SVM and separate validation cutoffs.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{lllllll}\toprule
+Model & Acc. & Prec. & Recall & F1 & AP & ROC\\
+Struct. & 0.9502 & 0.4894 & 0.5391 & 0.5130 & 0.5206 & 0.9111\\
+Text & 0.9859 & 0.9691 & 0.7344 & 0.8356 & 0.8828 & 0.9773\\
+Both & 0.9844 & 0.8919 & 0.7734 & 0.8285 & 0.8887 & 0.9829\\
+\bottomrule\end{tabular}}\par
+{Does combining help? Relative to structured features alone, combined test F1 changed by +0.3154. Relative to text alone the change was -0.0071. The combined model ranked ads better by AP but lost precision at its chosen cutoff.\par}
+{Fraud signals. Leading positive SVM terms included link, sales executive, administrative, income, money. The largest positive structured coefficients included the San Mateo location, a California entry without a city and the design industry. Each association is conditional on the other inputs and their scaling. These signals do not prove fraud.\par}
+{False positives. A tax clerk ad (ID 12330) had a logo and profile, but oil and energy and Houston increased its score relative to an average ad. A sales ad (13981) and a senior finance consultant role (4536) lacked both trust signals. Accounting also raised the latter score. These are legitimate ads where the model relied on patterns shared with scams.\par}
+{\footnotesize\itshape Table 6. Test errors. A score above the SVM cutoff flags fraud.\par}
+\par\noindent\resizebox{\columnwidth}{!}{\begin{tabular}{llllll}\toprule
+ID & Error & Margin & Logo & Profile & Words\\
+12330 & FP & 0.1194 & Yes & Yes & 644\\
+13981 & FP & 0.2704 & No & No & 224\\
+4536 & FP & 0.3691 & No & No & 381\\
+17757 & FN & -0.5154 & No & No & 9\\
+17617 & FN & -0.4837 & No & No & 176\\
+\bottomrule\end{tabular}}\par
+{FP denotes a false alert and FN a missed scam. The two missed scams also lacked profiles and logos. These omissions alone do not decide the prediction.\par}
+{\bfseries 7. Conclusion\par}
+{The SVM ranked fraud well, but optimizing the validation margin missed more scams on test than the default. Repeated employer templates may inflate a random split. An employer-disjoint evaluation would better test generalization.\par}
+{\bfseries 8. AI Use Disclosure\par}
+{OpenAI Codex (GPT-6) generated all notebook cells, report sections and supporting files, executed the local experiments and drafted the interpretation. Automated checks compared saved metrics with confusion counts and PDF tables. Student reproduction, independent analysis and acceptance of responsibility remain pending.\par}
+{\bfseries 9. References\par}
+{[1] S. Bansal. Real / Fake Job Posting Prediction. Employment Scam Aegean Dataset (EMSCAD), Kaggle, CC0. Dataset and download instructions in data/README.md.\par}
+{[2] F. Pedregosa et al. Scikit-learn: Machine Learning in Python. JMLR 12, 2825-2830, 2011.\par}
+\end{document}

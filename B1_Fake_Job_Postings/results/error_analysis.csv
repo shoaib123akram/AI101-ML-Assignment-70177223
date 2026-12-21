@@ -1,0 +1,13 @@
+error,id,title,score,logo,profile_missing,words,signals
+FP,12330,tax clerk,0.1194447168728443,1,0,644,"industry_oil & energy, location_us, tx, houston, function_accounting/auditing, words"
+FP,13981,sales rock star wanted!!! $k+,0.27042590675044964,0,1,224,"industry_telecommunications, missing_company_profile, has_company_logo, characters"
+FP,4536,senior finance consultant,0.36914402541537783,0,1,381,"industry_accounting, function_finance, missing_company_profile, has_company_logo"
+FP,3471,controls - plc programmer,0.49562188356893044,0,1,301,"industry_oil & energy, missing_company_profile, has_company_logo, missing_function"
+FP,17383,warehouse office manager,0.13477178240563625,1,1,380,"function_administrative, missing_company_profile, missing_required_experience, missing_required_education"
+FP,12458,surveyors / order takers,0.15634237788448135,0,1,153,"missing_company_profile, has_company_logo, characters, function_customer service"
+FN,17757,boys & girls club,-0.51536145857675,0,1,9,"words, required_education_unknown, industry_unknown, function_unknown"
+FN,17617,cnc programmer,-0.48368837242454205,0,1,176,"required_education_bachelor's degree, words, industry_unknown, function_unknown"
+FN,11038,migration center,-0.3997107514980165,0,1,7,"words, required_education_unknown, industry_unknown, function_unknown"
+FN,17649,vemma brand partner,-0.25128956251019713,0,1,78,"words, missing_required_experience, required_education_unknown, function_marketing"
+FN,17514,office manager,-0.6213851947976855,0,1,2,"words, required_education_unknown, industry_unknown, function_unknown"
+FN,17627,data center migration app lead for full-time opportunit,-0.8580080919545829,0,1,94,"required_education_bachelor's degree, words, missing_required_experience, missing_required_education"
