@@ -1,0 +1,4 @@
+﻿model,bigram,bigram_examples,trigram,trigram_examples
+GRU,99.7,a unk | unk unk | the unk | the unk,93.9,a unk unk | unk unk unk | the unk of | the unk of
+Lead-1,4.2,premier league | his first | of the | in his,0.6,a lot of | in china s | i don t | 7 6 7
+T5,3.3,of the | the site | more than | government has,0.0,

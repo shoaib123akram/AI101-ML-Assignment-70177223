@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pt
+*.bin
+*.safetensors
+*.parquet
+*.ckpt
+.env
+.venv/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+*.aux
+*.log
+*.out

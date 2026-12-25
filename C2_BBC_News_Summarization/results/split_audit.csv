@@ -1,0 +1,4 @@
+﻿split,rows,columns,null_article,null_summary,blank_article,blank_summary,duplicate_article,duplicate_summary,cross_split_article,eligible,selected
+train,204045,"document, summary, id",0,0,28,0,174,941,0,203843,20000
+validation,11332,"document, summary, id",0,0,5,0,0,8,9,11318,1000
+test,11334,"document, summary, id",0,0,1,0,4,11,5,11324,1000
